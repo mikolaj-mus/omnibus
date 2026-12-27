@@ -1,0 +1,7 @@
+mt01|easy|Kto wymyślił „Magic: The Gathering”?|Richard Garfield|Gary Gygax|Klaus Teuber|Reiner Knizia|Był wtedy doktorantem matematyki. Szukał gry, którą można rozegrać między punktami programu konwentu.
+mt02|easy|Z iloma punktami życia zaczyna się zwykły pojedynek w „Magic: The Gathering”?|20|10|30|50|W popularnej odmianie Commander każdy gracz ma ich 40.
+mt03|medium|Która karta „Magic: The Gathering” z pierwszych serii jest najsłynniejsza i najdroższa?|Black Lotus|Lightning Bolt|Shivan Dragon|Serra Angel|Daje za darmo trzy many. Pojedyncze egzemplarze sprzedano za setki tysięcy dolarów.
+mt04|easy|Jaki typ podstawowego lądu daje czarną manę?|Bagno|Góra|Las|Wyspa|Góra daje manę czerwoną, las zieloną, wyspa niebieską, a równina białą.
+mt05|easy|Która firma wydaje „Magic: The Gathering”?|Wizards of the Coast|Games Workshop|Fantasy Flight Games|Konami|Zyski z „Magica” pozwoliły jej kupić w 1997 roku wydawcę „Dungeons & Dragons”.
+mt06|medium|Ile kart musi mieć co najmniej standardowa talia do „Magic: The Gathering”?|60|30|40|100|Zwykle ponad jedną trzecią stanowią lądy. Talia do odmiany Commander liczy dokładnie 100 kart.
+mt07|easy|Ile egzemplarzy tej samej karty, poza podstawowymi lądami, wolno mieć w standardowej talii?|4|1|2|10|Na początku nie było limitu i powstawały talie nie do pokonania, więc szybko go wprowadzono.

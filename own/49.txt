@@ -1,0 +1,13 @@
+na01|easy|Kto napisał „Opowieści z Narnii”?|C.S. Lewis|J.R.R. Tolkien|Roald Dahl|Lewis Carroll|Lewis i Tolkien przyjaźnili się i czytali sobie nawzajem rękopisy w oksfordzkim pubie.
+na02|easy|Jak ma na imię lew, stwórca Narnii?|Aslan|Simba|Ryczypisk|Tasz|„Aslan” to po turecku lew.
+na03|easy|Przez jaki mebel dzieci trafiają do Narnii po raz pierwszy?|Przez szafę|Przez kufer|Przez lustro|Przez kominek|Zrobiono ją z drewna jabłoni, która wyrosła z narnijskiego owocu.
+na04|medium|Które imię NIE należy do rodzeństwa Pevensie?|Eustachy|Piotr|Zuzanna|Edmund|Eustachy to ich nieznośny kuzyn, który na pewien czas zmienił się w smoka. Czwarta jest Łucja.
+na05|medium|Jak ma na imię Biała Czarownica?|Jadis|Maugrim|Morgana|Bellatriks|Pochodzi z martwego świata Charn, który sama zniszczyła jednym słowem.
+na06|medium|Czym w oryginale Biała Czarownica częstuje Edmunda?|Rachatłukum|Czekoladą|Piernikami|Lodami|W polskim przekładzie zamieniono je na ptasie mleczko, bliższe naszym dzieciom.
+na07|easy|Kim jest pan Tumnus?|Faunem|Bobrem|Centaurem|Krasnoludem|Lewisa od lat prześladował obraz fauna z parasolem i paczkami w zaśnieżonym lesie. Od niego zaczęła się Narnia.
+na08|medium|Jakim zwierzęciem jest dzielny Ryczypisk?|Myszą|Bobrem|Borsukiem|Wiewiórką|Rycerska mysz straciła w bitwie ogon, a Aslan go jej przywrócił.
+na09|medium|Który tom „Opowieści z Narnii” ukazał się jako pierwszy?|Lew, czarownica i stara szafa|Siostrzeniec czarodzieja|Książę Kaspian|Ostatnia bitwa|Według kolejności wydarzeń pierwszy jest „Siostrzeniec czarodzieja”, napisany jako jeden z ostatnich.
+na10|medium|Który tom opisuje stworzenie Narnii?|Siostrzeniec czarodzieja|Srebrne krzesło|Koń i jego chłopiec|Książę Kaspian|Aslan stwarza świat śpiewem. Dowiadujemy się też, skąd wzięła się latarnia w lesie.
+na11|medium|Kto zagrał Białą Czarownicę w filmie z 2005 roku?|Tilda Swinton|Cate Blanchett|Nicole Kidman|Charlize Theron|Swinton zagrała też Starożytną w „Doktorze Strange’u”.
+na12|medium|Kto użyczył głosu Aslanowi w filmach z lat 2005-2010?|Liam Neeson|Sean Connery|Ian McKellen|Jeremy Irons|Neeson był wcześniej mistrzem Jedi Qui-Gonem w „Gwiezdnych wojnach”.
+na13|hard|Jak nazywa się zamek królów Narnii?|Ker-Paravel|Minas Tirith|Camelot|Winterfell|Stoją w nim cztery trony dla dwóch Synów Adama i dwóch Córek Ewy.

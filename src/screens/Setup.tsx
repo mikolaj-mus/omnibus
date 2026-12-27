@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { CATEGORIES } from '../game/categories';
+import { CATEGORIES, GROUPS, groupOf } from '../game/categories';
 import { QUESTIONS } from '../game/questions';
 import { CODE_LEN, NAME_MAX, cleanCode, cleanName } from '../net/protocol';
 import { getName, setName } from '../prefs';
@@ -14,14 +14,30 @@ export function CategoryPicker({ value, onChange }: { value: number[]; onChange:
     <>
     <div className="cats" role="group" aria-label="Kategorie">
       <button className="pill" aria-pressed={value.length === 0} onClick={() => onChange([])}>Wszystkie</button>
-      {CATEGORIES.map((c) => (
-        <button key={c.id} className="pill" aria-pressed={value.includes(c.id)}
-          onClick={() => onChange(value.includes(c.id) ? value.filter((x) => x !== c.id) : [...value, c.id])}>
-          <span aria-hidden="true">{c.icon}</span> {c.name}
-        </button>
-      ))}
     </div>
-    <p className="muted" role="status">{value.length ? 'Tylko wybrane kategorie' : 'Wszystkie kategorie'}. Liczba pytań: {n}.</p>
+    {GROUPS.map((g) => {
+      const list = CATEGORIES.filter((c) => groupOf(c.id) === g.id);
+      const full = list.every((c) => value.includes(c.id));
+      const others = value.filter((id) => groupOf(id) !== g.id);
+      return (
+        <section key={g.id} aria-label={g.name}>
+          <div className="grouphead">
+            <h3>{g.name}</h3>
+            <button onClick={() => onChange(full ? others : [...others, ...list.map((c) => c.id)])}
+              aria-label={`${full ? 'Odznacz' : 'Zaznacz'} całą grupę: ${g.name}`}>{full ? 'Odznacz' : 'Zaznacz całą grupę'}</button>
+          </div>
+          <div className="cats">
+            {list.map((c) => (
+              <button key={c.id} className="pill" aria-pressed={value.includes(c.id)}
+                onClick={() => onChange(value.includes(c.id) ? value.filter((x) => x !== c.id) : [...value, c.id])}>
+                <span aria-hidden="true">{c.icon}</span> {c.name}
+              </button>
+            ))}
+          </div>
+        </section>
+      );
+    })}
+    <p className="muted catcount" role="status">{value.length ? 'Tylko wybrane kategorie' : 'Wszystkie kategorie'}. Liczba pytań: {n}.</p>
     </>
   );
 }

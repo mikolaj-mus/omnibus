@@ -1,0 +1,13 @@
+dr01|easy|Kto napisał powieść „Drakula”?|Bram Stoker|Mary Shelley|Edgar Allan Poe|Robert Louis Stevenson|Irlandczyk był na co dzień dyrektorem teatru w Londynie. Powieść uczyniła go sławnym dopiero po śmierci.
+dr02|medium|W którym roku ukazał się „Drakula”?|1897|1818|1850|1922|Stoker pracował nad książką siedem lat, a jego hrabia miał się początkowo nazywać Wampyr.
+dr03|easy|Kto w powieści jest głównym łowcą Drakuli?|Abraham van Helsing|Jonathan Harker|Victor Frankenstein|Sherlock Holmes|Holenderski profesor nosi to samo imię, co autor: Bram to skrót od Abrahama.
+dr04|easy|W jakiej krainie leży zamek Drakuli?|W Siedmiogrodzie|W Bawarii|W Galicji|Na Morawach|Dziś to część Rumunii. Turystom jako „zamek Drakuli” pokazuje się twierdzę Bran.
+dr05|medium|Jaki zawód wykonuje Jonathan Harker?|Prawnik|Lekarz|Dziennikarz|Duchowny|Jedzie do hrabiego, by pomóc mu kupić dom w Anglii, i zostaje więźniem zamku.
+dr06|medium|Co zjada pacjent Renfield?|Muchy i pająki|Surowe mięso|Ziemię|Kwiaty|Wierzy, że pochłania w ten sposób ich życie. Jest zamknięty w zakładzie doktora Sewarda.
+dr07|hard|Jak nazywa się statek, którym Drakula płynie do Anglii?|Demeter|Mary Celeste|Pequod|Argo|Załoga ginie jeden po drugim, a martwy kapitan stoi przywiązany do steru. Stoker wzorował się na prawdziwym rozbitym statku.
+dr08|easy|Jaki niemy film z 1922 roku był nielegalną ekranizacją „Drakuli”?|Nosferatu|Golem|Gabinet doktora Caligari|Metropolis|Wdowa po Stokerze wygrała proces i kopie kazano zniszczyć. Kilka na szczęście ocalało.
+dr09|medium|Kto grał hrabiego Drakulę w słynnym filmie z 1931 roku?|Bela Lugosi|Boris Karloff|Max Schreck|Lon Chaney|Węgierski aktor pochowany został w pelerynie Drakuli.
+dr10|medium|Kto zagrał Drakulę w filmie Francisa Forda Coppoli?|Gary Oldman|Christopher Lee|Tom Cruise|Anthony Hopkins|Anthony Hopkins grał tam van Helsinga. Efekty specjalne wykonano wyłącznie dawnymi metodami, bez komputera.
+dr11|medium|Od jakiego władcy Drakula wziął nazwisko?|Od Włada Palownika|Od Iwana Groźnego|Od Stefana Batorego|Od Macieja Korwina|Ojciec hospodara należał do Zakonu Smoka, stąd przydomek Dracul. „Drakula” to jego syn.
+dr12|medium|W jakiej formie napisano „Drakulę”?|Listów i dzienników|Dramatu|Poematu|Jednego długiego monologu|Są w niej też telegramy i wycinki z gazet. Sam Drakula nie dostaje głosu jako narrator.
+dr13|medium|Która bohaterka zostaje w powieści zamieniona w wampirzycę i zabita kołkiem?|Lucy|Mina|Elizabeth|Carmilla|Narzeczony musi to zrobić osobiście. Następną ofiarą hrabiego jest Mina, żona Harkera.

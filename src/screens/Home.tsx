@@ -32,7 +32,7 @@ export function Home({ cats, onCats, go }: {
         Pytania: <a href="https://opentdb.com" target="_blank" rel="noreferrer">Open Trivia Database</a>, wybrane, częściowo zmienione i
         przetłumaczone na polski, licencja{' '}
         <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.pl" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>.
-        Większość pytań o Harrym Potterze powstała na potrzeby tej gry. To nieoficjalny quiz fanowski.
+        Wiele pytań o Harrym Potterze i światach fantasy powstało na potrzeby tej gry. To nieoficjalny quiz fanowski.
       </footer>
     </main>
   );

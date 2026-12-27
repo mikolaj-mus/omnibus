@@ -1,0 +1,10 @@
+ds01|easy|Jakie studio stworzyło „Dark Souls”?|FromSoftware|Capcom|Konami|Square Enix|Japońska firma zaczynała od programów biurowych. Wcześniej słynęła z serii „Armored Core”.
+ds02|easy|Jaki napis pojawia się po śmierci w angielskiej wersji „Dark Souls”?|YOU DIED|GAME OVER|TRY AGAIN|WASTED|Czerwony napis stał się memem. „Wasted” pochodzi z serii „Grand Theft Auto”.
+ds03|easy|Przy czym odpoczywa się i odnawia zdrowie w „Dark Souls”?|Przy ognisku|Przy fontannie|W karczmie|Przy pomniku|W ognisko wbity jest skręcony miecz. Odpoczynek przywraca też do życia większość wrogów.
+ds04|medium|Z kim razem walczy Ornstein w słynnym pojedynku w Anor Londo?|Ze Smoughiem|Z Artoriasem|Z Gwynem|Z Siegmeyerem|Gdy jeden zginie, drugi wchłania jego moc i leczy się do pełna.
+ds05|easy|Co chwali rycerz Solaire?|Słońce|Księżyc|Ogień|Deszcz|Gest z rozłożonymi ramionami i hasło „Praise the Sun” są symbolem serii.
+ds06|medium|Kto jest ostatnim przeciwnikiem w pierwszym „Dark Souls”?|Gwyn|Seath|Nito|Manus|Władca popiołów poświęcił się, by podtrzymać Pierwszy Płomień. Walce towarzyszy cicha melodia na fortepian.
+ds07|easy|Jaką grę FromSoftware z 2022 roku współtworzył George R.R. Martin?|Elden Ring|Sekiro|Bloodborne|Armored Core VI|Pisarz wymyślił mitologię świata, a studio dopisało do niej właściwą historię.
+ds08|medium|Jaka gra z 2009 roku była duchową poprzedniczką „Dark Souls”?|Demon’s Souls|Bloodborne|King’s Quest|Shadow of the Colossus|Szef Sony uznał ją podobno za okropną. Odnowiona wersja otwierała sprzedaż PlayStation 5.
+ds09|medium|W którym roku ukazało się pierwsze „Dark Souls”?|2011|2007|2014|2016|Druga część wyszła w 2014 roku, a trzecia w 2016.
+ds10|medium|W jakim królestwie toczy się akcja „Dark Souls III”?|Lothric|Lordran|Drangleic|Yharnam|Yharnam to miasto z „Bloodborne”, innej gry tych samych twórców.

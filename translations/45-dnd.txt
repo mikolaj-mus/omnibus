@@ -1,0 +1,5 @@
+1c44bf|Której klasy NIE ma w podręczniku gracza do „Dungeons & Dragons” 5e?|Inżyniera|Wojownika|Paladyna|Barda
+da22e4|Jaki jest najwyższy poziom postaci w „Dungeons & Dragons” 5e?|=
+212531|Którą cechę dodaje się do rzutu na inicjatywę w piątej edycji „Dungeons & Dragons”?|Zręczność|Kondycję|Siłę|Mądrość
+f8cda0|Która klasa w „Dungeons & Dragons” zawdzięcza moc paktowi z potężną istotą?|Czarownik (Warlock)|Czarodziej (Wizard)|Zaklinacz (Sorcerer)|Kapłan (Cleric)
+2b80cc|Który potwór z podstawowego bestiariusza piątej edycji „Dungeons & Dragons” ma najwyższy poziom wyzwania?|Tarrasque|Obserwator|Displacer Beast|Licz

@@ -1,0 +1,11 @@
+dd01|medium|Kto stworzył „Dungeons & Dragons” razem z Dave’em Arnesonem?|Gary Gygax|Richard Garfield|Steve Jackson|Ed Greenwood|Wydawnictwa nie chciały gry, więc Gygax założył własne. Pierwsze zestawy składano ręcznie.
+dd02|medium|W którym roku ukazało się „Dungeons & Dragons”?|1974|1965|1983|1991|Pierwszy nakład liczył tysiąc sztuk. Gra zapoczątkowała cały gatunek gier fabularnych.
+dd03|easy|Jaka kość jest symbolem „Dungeons & Dragons”?|Dwudziestościenna|Sześciościenna|Dziesięciościenna|Stuścienna|Wynik 20 w ataku to trafienie krytyczne, a 1 oznacza pudło.
+dd04|easy|Jak nazywa się osoba prowadząca grę w „Dungeons & Dragons”?|Mistrz Podziemi|Strażnik Tajemnic|Narrator|Arcymag|Opisuje świat i gra wszystkie poboczne postacie. Strażnik Tajemnic prowadzi „Zew Cthulhu”.
+dd05|easy|Od jakiego demona z D&D wzięto nazwę potwora w pierwszym sezonie „Stranger Things”?|Demogorgona|Orcusa|Asmodeusza|Baphometa|W grze ma dwie głowy pawiana i macki zamiast rąk, więc nie przypomina serialowego.
+dd06|medium|Ile głów ma Tiamat, królowa złych smoków?|5|3|7|9|Każda ma inny kolor: biały, czarny, zielony, niebieski i czerwony. Imię pochodzi z mitologii babilońskiej.
+dd07|easy|Ile podstawowych cech ma postać w „Dungeons & Dragons”?|6|4|5|8|To siła, zręczność, kondycja, inteligencja, mądrość i charyzma.
+dd08|medium|Jak nazywa się słynny mroczny elf z powieści R.A. Salvatore’a?|Drizzt Do’Urden|Elminster|Raistlin Majere|Strahd|Walczy dwoma sejmitarami, a towarzyszy mu magiczna pantera Guenhwyvar.
+dd09|easy|Która gra z 2023 roku opiera się na zasadach „Dungeons & Dragons”?|Baldur’s Gate 3|Diablo IV|Starfield|Hogwarts Legacy|Belgijskie Larian Studios zdobyło za nią wszystkie najważniejsze nagrody dla gry roku.
+dd10|medium|Kto zagrał główną rolę w filmie „Dungeons & Dragons: Złodziejski honor”?|Chris Pine|Chris Pratt|Chris Evans|Chris Hemsworth|Gra barda Edgina. Złego czarodzieja ściga między innymi z barbarzynką, którą gra Michelle Rodriguez.
+dd11|medium|Ile małych oczu na szypułkach ma obserwator (beholder)?|10|5|8|12|Każde rzuca inny promień, a wielkie oko na środku wygasza magię.

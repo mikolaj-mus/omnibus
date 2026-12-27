@@ -1,0 +1,5 @@
+1c44bf|Podręcznik ma 12 klas. Najbliżej inżyniera jest wynalazca (Artificer), dodany w późniejszych książkach.
+da22e4|Na 20. poziomie bohater dorównuje legendom i mierzy się z zagrożeniami dla całych światów.
+212531|Rzuca się kością dwudziestościenną i dodaje modyfikator. Kto ma najwyższy wynik, działa pierwszy.
+f8cda0|Patronem może być diabeł, pradawny władca feerii albo istota spoza świata. Czarodziej uczy się magii z ksiąg.
+2b80cc|To potwór o poziomie wyzwania 30. Nazwę wzięto od Tarasque, smoka z prowansalskiej legendy.

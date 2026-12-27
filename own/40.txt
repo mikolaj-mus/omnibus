@@ -1,0 +1,15 @@
+gt01|easy|Jak brzmi dewiza rodu Starków?|„Nadchodzi zima”|„Ogień i krew”|„Nasza jest furia”|„Usłysz mój ryk”|To jedna z niewielu dewiz, która jest ostrzeżeniem, a nie przechwałką. „Ogień i krew” to słowa Targaryenów.
+gt02|easy|Kto zagrał Jona Snowa?|Kit Harington|Richard Madden|Alfie Allen|Sean Bean|Prywatnie ożenił się z Rose Leslie, która grała jego ukochaną Ygritte.
+gt03|easy|Kto zagrał Tyriona Lannistera?|Peter Dinklage|Warwick Davis|Nikolaj Coster-Waldau|Charles Dance|Za tę rolę zdobył cztery nagrody Emmy.
+gt04|easy|Kto zagrał Daenerys Targaryen?|Emilia Clarke|Lena Headey|Sophie Turner|Natalie Dormer|Podczas pracy nad serialem przeszła dwa tętniaki mózgu, co ujawniła dopiero po latach.
+gt05|medium|Jak wabi się wilkor Jona Snowa?|Duch|Lato|Nymeria|Szary Wiatr|To albinos z czerwonymi oczami. Każde z dzieci Neda Starka dostało własnego wilkora.
+gt06|medium|Który z tych smoków NIE należał do Daenerys?|Balerion|Drogon|Rhaegal|Viserion|Balerion, zwany Czarnym Strachem, służył Aegonowi Zdobywcy trzysta lat wcześniej.
+gt07|easy|Ile sezonów liczy serial „Gra o tron”?|8|6|7|10|Serial wyprzedził książki, więc zakończenie powstało przed ostatnimi tomami.
+gt08|medium|Jak nazywa się miecz Aryi Stark?|Igła|Lód|Długi Pazur|Jedyny Obrońca|Dostała go od Jona Snowa, a nazwa to żart z szycia, którego nie znosiła.
+gt09|medium|Kto w serialu zabija Nocnego Króla?|Arya Stark|Jon Snow|Bran Stark|Theon Greyjoy|Zrobiła to sztyletem, od którego kilka lat wcześniej zaczęła się cała intryga.
+gt10|medium|Kto zostaje królem w finale serialu?|Bran Stark|Jon Snow|Tyrion Lannister|Gendry|Żelazny Tron stopił wcześniej smok. Zakończenie rozczarowało wielu widzów.
+gt11|easy|Jakie zwierzę widnieje w herbie Lannisterów?|Lew|Jeleń|Kraken|Wilkor|Jeleń to znak Baratheonów, a kraken Greyjoyów.
+gt12|medium|Który ród zdradził Starków na „Krwawych Godach”?|Freyowie|Tyrellowie|Greyjoyowie|Arrynowie|Pomysł wziął się z historii Szkocji, między innymi z „czarnej kolacji” z 1440 roku.
+gt13|medium|W jakim mieście kręcono wiele scen Królewskiej Przystani?|W Dubrowniku|W Splicie|W Wenecji|W Atenach|Serial przyciągnął do chorwackiego miasta takie tłumy, że wprowadzono ograniczenia dla turystów.
+gt14|medium|Jaki serial opowiada o Targaryenach prawie 200 lat przed „Grą o tron”?|Ród smoka|Wiedźmin|Pierścienie władzy|Koło czasu|Przedstawia wojnę domową zwaną Tańcem Smoków, na podstawie książki „Ogień i krew”.
+gt15|hard|Co znaczy zwrot „Valar morghulis”?|Wszyscy ludzie muszą umrzeć|Zima jest bliska|Niech żyje król|Ogień oczyszcza|Odpowiada się na niego „Valar dohaeris”, czyli „wszyscy ludzie muszą służyć”.

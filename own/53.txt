@@ -1,0 +1,14 @@
+sd01|easy|Kto napisał cykl „Świat Dysku”?|Terry Pratchett|Douglas Adams|Neil Gaiman|Philip Pullman|Gdy dostał tytuł szlachecki, wykuł sobie miecz, dodając do stali kawałki meteorytu.
+sd02|easy|Na czym spoczywa Świat Dysku?|Na czterech słoniach stojących na żółwiu|Na barkach tytana|Na grzbiecie smoka|Na wielkim drzewie|Pomysł zaczerpnięto z dawnych mitów. Żółw A’Tuin płynie przez kosmos w nieznanym kierunku.
+sd03|easy|Jak w tekście wyróżniają się wypowiedzi Śmierci?|SĄ PISANE WIELKIMI LITERAMI|Są rymowane|Są pisane wspak|Są po łacinie|Śmierć jest życzliwym, choć zdziwionym obserwatorem ludzi. Lubi koty i curry.
+sd04|medium|Jak wabi się koń Śmierci?|Pimpuś|Błyskawica|Mrok|Czaszka|Śmierć próbował konia szkieletowego, ale musiał co chwilę zbierać kości. W oryginale koń nazywa się Binky.
+sd05|easy|Jak nazywa się największe miasto Świata Dysku?|Ankh-Morpork|Lankhmar|Klatch|Quirm|Rzeka Ankh jest tak brudna, że da się po niej chodzić.
+sd06|medium|Jakim zwierzęciem jest Bibliotekarz Niewidocznego Uniwersytetu?|Orangutanem|Szympansem|Sową|Kotem|Zamieniła go magia. Nie chce wrócić do ludzkiej postaci, a na nazwanie go małpą reaguje źle.
+sd07|medium|Kto jest nieudolnym magiem i bohaterem pierwszej powieści cyklu?|Rincewind|Ridcully|Vetinari|Moist von Lipwig|Jego kapelusz ma napis „Maggus”, z błędem. Najlepiej wychodzi mu ucieczka.
+sd08|easy|Jaki tytuł nosi pierwsza powieść o Świecie Dysku?|Kolor magii|Mort|Straż! Straż!|Blask fantastyczny|Ukazała się w 1983 roku. Kolor magii, oktaryna, widzą tylko magowie i koty.
+sd09|medium|Kto dowodzi Strażą Miejską w Ankh-Morpork?|Samuel Vimes|Marchewa Żelaznywładsson|Havelock Vetinari|Fred Colon|Zaczyna jako zgorzkniały pijak, a wbrew sobie zostaje księciem.
+sd10|medium|Jaki urząd sprawuje Havelock Vetinari?|Patrycjusza|Króla|Arcykapłana|Nadrektora|Z wykształcenia jest skrytobójcą. Zalegalizował Gildię Złodziei, która sama pilnuje porządku.
+sd11|medium|Na czym porusza się Bagaż, magiczny kufer?|Na setkach małych nóżek|Na kółkach|Na skrzydłach|Na płozach|Zrobiono go z myślącej gruszy. Bywa, że zjada wrogów, a potem oddaje czyste ubrania.
+sd12|medium|Jaką powieść Pratchett napisał z Neilem Gaimanem?|Dobry omen|Gwiezdny pył|Amerykańscy bogowie|Koralina|Anioł i demon próbują zapobiec końcowi świata. W serialu zagrali ich Michael Sheen i David Tennant.
+sd13|medium|Kto przetłumaczył większość „Świata Dysku” na polski?|Piotr W. Cholewa|Andrzej Polkowski|Maria Skibniewska|Jerzy Kozłowski|Za przekłady gier słownych dostał wiele nagród. Z wykształcenia jest matematykiem.
+sd14|hard|Ile powieści liczy cykl „Świat Dysku”?|41|12|27|60|Ostatnia, „Pasterska korona”, ukazała się po śmierci autora w 2015 roku.

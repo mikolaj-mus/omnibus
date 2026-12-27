@@ -44,7 +44,7 @@ npm run build    # gotowa gra w dist/index.html
 
 ## Pytania
 
-Tłumaczenia są w `translations/`, a wyjaśnienia pokazywane po odpowiedzi w `explanations/`, po jednym w wierszu. Pytania spoza Open Trivia Database (większość kategorii o Harrym Potterze) są w `own/`. Kategoria Fantasy zbiera pytania o fantasy, „Gwiezdnych wojnach”, Marvelu i DC z różnych kategorii źródłowych. Po zmianach:
+Tłumaczenia są w `translations/`, a wyjaśnienia pokazywane po odpowiedzi w `explanations/`, po jednym w wierszu. Pytania spoza Open Trivia Database (głównie o Harrym Potterze i światach fantasy) są w `own/`. Kategorie o numerach od 35 to światy fantasy, z pytaniami z różnych kategorii źródłowych. Usunięte pytania o anime i mandze leżą w `usuniete/` i nie trafiają do gry. Po zmianach:
 
 ```sh
 npm run questions:build
@@ -55,4 +55,4 @@ npm run questions:check
 
 ## Licencja pytań
 
-Pytania pochodzą z [Open Trivia Database](https://opentdb.com). Zostały wybrane, przetłumaczone na polski, a część odpowiedzi zmieniono. Pytania z `own/` napisano na potrzeby tej gry. Pliki w `data-source/`, `translations/`, `explanations/`, `own/` i `src/data/` są dostępne na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl).
+Pytania pochodzą z [Open Trivia Database](https://opentdb.com). Zostały wybrane, przetłumaczone na polski, a część odpowiedzi zmieniono. Pytania z `own/` napisano na potrzeby tej gry. Pliki w `data-source/`, `translations/`, `explanations/`, `own/`, `usuniete/` i `src/data/` są dostępne na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl).

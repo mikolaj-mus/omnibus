@@ -1,0 +1,10 @@
+es01|easy|Kim jest bohater „Skyrima”?|Smoczym Dziecięciem (Dovahkiin)|Szarym Strażnikiem|Wiedźminem|Nerevaryjczykiem|Dovahkiin potrafi wchłaniać dusze smoków. Nerevaryjczyk to bohater „Morrowinda”.
+es02|medium|Jak nazywa się smok, główny przeciwnik w „Skyrimie”?|Alduin|Paarthurnax|Odahviing|Smaug|Zwany jest Pożeraczem Światów. Paarthurnax to jego brat, który stanął po stronie ludzi.
+es03|easy|Na jakim kontynencie toczy się akcja „The Elder Scrolls”?|Tamriel|Azeroth|Thedas|Faerûn|Skyrim, Morrowind i Cyrodiil to jego prowincje.
+es04|easy|W którym roku ukazał się „Skyrim”?|2011|2006|2009|2015|Datę wybrano efektownie: 11.11.11. Potem grę wydawano na tyle urządzeń, że stało się to żartem.
+es05|easy|Jakie słowa krzyczy bohater „Skyrima”, by odrzucić wroga?|Fus Ro Dah|Yol Toor Shul|Wuld Nah Kest|Avada Kedavra|To „siła, równowaga, pchnięcie” w języku smoków. „Yol Toor Shul” to zianie ogniem.
+es06|medium|Jaka rasa pochodzi z prowincji Morrowind?|Mroczne elfy|Leśne elfy|Orkowie|Nordowie|Nazywają się Dunmerami. Popielatą skórę i czerwone oczy mają przez klątwę bogini Azury.
+es07|medium|Jaki podtytuł nosiła pierwsza gra z serii „The Elder Scrolls”?|Arena|Daggerfall|Redguard|Battlespire|Miała być grą o walkach gladiatorów, ale poboczne zadania okazały się ciekawsze niż areny.
+es08|easy|W co dostał strzałą strażnik ze słynnego tekstu ze „Skyrima”?|W kolano|W oko|W ramię|W plecy|„Też byłem poszukiwaczem przygód, ale dostałem strzałą w kolano” stało się słynnym memem.
+es09|medium|Kto przewodzi zbuntowanym Nordom w „Skyrimie”?|Ulfric|Tullius|Balgruuf|Delphine|Zabił króla krzykiem w pojedynku. Gracz może stanąć po jego stronie albo Cesarstwa.
+es10|easy|Jakie studio tworzy serię „The Elder Scrolls”?|Bethesda|BioWare|Obsidian|CD Projekt Red|To samo studio przejęło serię „Fallout”. Od 2021 roku należy do Microsoftu.

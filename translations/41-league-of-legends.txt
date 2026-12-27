@@ -1,0 +1,6 @@
+8904ef|Która postać z „League of Legends” ma przydomek „Wirtuoz”?|=
+6ecd29|W którym roku ukazało się „League of Legends”?|=
+f1e552|Która postać z „League of Legends” nosi przydomek „Złowieszcze Ostrze”?|=
+c895c8|Która postać z „League of Legends” NIE jest Yordlem?|=
+ac0a38|Halloweenowe wydarzenie w „League of Legends” nazywało się pierwotnie „The Reckoning”.|F
+89f37d|Jaki gatunek reprezentują „League of Legends”, „Dota 2” i „Smite”?|MOBA|RTS|FPS|RPG

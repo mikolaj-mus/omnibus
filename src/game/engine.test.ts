@@ -78,6 +78,16 @@ describe('losowanie pytań', () => {
     expect(p.filter((q) => q.cat === 9)).toHaveLength(5);
     expect(p.some((q) => q.cat === 23)).toBe(false);
   });
+  it('grupa światów fantasy nie wypiera zwykłej wiedzy', () => {
+    const worlds = [33, 34, 36, 37, 40, 49, 50, 51, 52];
+    const main = [9, 10, 11, 12, 13, 14, 15, 16, 17, 18];
+    const big = [...worlds, ...main].flatMap((c) => mk(12, c));
+    const p = pickQuestions(big, [...worlds, ...main]);
+    expect(p.filter((q) => worlds.includes(q.cat)).length).toBeLessThanOrEqual(1);
+    const only = pickQuestions(big, [36, 37]);
+    expect(only).toHaveLength(10);
+    expect(only.filter((q) => q.cat === 36)).toHaveLength(5);
+  });
   it('unika pytań widzianych niedawno', () => {
     const seen = mk(20, 9).map((q) => q.id);
     expect(pickQuestions(pool, [9], seen).some((q) => seen.includes(q.id))).toBe(false);

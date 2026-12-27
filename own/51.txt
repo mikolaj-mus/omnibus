@@ -1,0 +1,14 @@
+pj01|easy|Który bóg jest ojcem Percy’ego Jacksona?|Posejdon|Zeus|Hades|Apollo|Dlatego woda leczy Percy’ego i dodaje mu sił.
+pj02|easy|Jak nazywa się miejsce, w którym szkolą się dzieci bogów?|Obóz Herosów|Akademia Olimpijska|Szkoła Chirona|Wyspa Bohaterów|Obóz leży na Long Island koło Nowego Jorku. Rzymscy herosi mają własny, Obóz Jupiter.
+pj03|easy|Czyją córką jest Annabeth Chase?|Ateny|Afrodyty|Demeter|Hery|Marzy o zawodzie architektki. Po matce odziedziczyła mądrość, a pająki budzą w niej grozę.
+pj04|easy|Kim jest Grover, przyjaciel Percy’ego?|Satyrem|Centaurem|Cyklopem|Duchem|Udaje ucznia o kulach, by ukryć kozie nogi. Marzy o odnalezieniu boga Pana.
+pj05|easy|Jaki tytuł nosi pierwszy tom o Percym Jacksonie?|Złodziej pioruna|Morze Potworów|Klątwa tytana|Ostatni Olimpijczyk|Percy jest niesłusznie oskarżony o kradzież pioruna Zeusa.
+pj06|medium|W co zmienia się miecz Percy’ego, gdy go nie używa?|W długopis|W pierścień|W monetę|W zegarek|Miecz nazywa się po grecku Anaklysmos. Zgubiony zawsze wraca do kieszeni.
+pj07|medium|Na szczycie jakiego budynku mieści się Olimp?|Empire State Building|Chrysler Building|Białego Domu|Statuy Wolności|Trzeba wjechać windą na 600. piętro, które oficjalnie nie istnieje.
+pj08|medium|Kim jest nauczyciel herosów Chiron?|Centaurem|Satyrem|Minotaurem|Tytanem|W mitach uczył Achillesa i Jazona. W książce ukrywa końskie ciało w wózku inwalidzkim.
+pj09|medium|Kto zagrał Percy’ego w filmie z 2010 roku?|Logan Lerman|Asa Butterfield|Josh Hutcherson|Walker Scobell|Autor książek nie był zadowolony z ekranizacji. Przy serialu z 2023 roku pracował już sam.
+pj10|medium|Kto zagrał Percy’ego w serialu Disney+?|Walker Scobell|Logan Lerman|Jacob Tremblay|Finn Wolfhard|Wcześniej grał młodszą wersję Ryana Reynoldsa w „Projekcie Adam”.
+pj11|medium|Od jakiego mitycznego bohatera Percy dostał imię?|Od Perseusza|Od Persefony|Od Parysa|Od Prometeusza|Mama wybrała je, bo Perseusz jako jeden z nielicznych herosów miał szczęśliwe zakończenie.
+pj12|medium|Z ilu tomów składa się pierwszy cykl „Percy Jackson i bogowie olimpijscy”?|5|3|4|7|W latach 2005-2009 ukazywał się jeden rocznie. Po nim powstali „Olimpijscy herosi”.
+pj13|medium|Który bóg za karę kieruje obozem dla herosów?|Dionizos|Hermes|Ares|Hefajstos|„Pan D.” nie może pić wina i celowo przekręca imiona obozowiczów.
+pj14|hard|Czyim synem jest zdrajca Luke Castellan?|Hermesa|Aresa|Hadesa|Zeusa|Hermes to bóg złodziei i podróżnych. Luke zaczyna służyć tytanowi Kronosowi.

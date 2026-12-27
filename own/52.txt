@@ -1,0 +1,12 @@
+er01|easy|Kto napisał „Eragona”?|Christopher Paolini|Rick Riordan|Terry Brooks|Philip Pullman|Zaczął pisać jako piętnastolatek. Książkę wydali najpierw jego rodzice.
+er02|easy|Jakiego koloru jest smoczyca Saphira?|Niebieskiego|Czerwonego|Zielonego|Złotego|Imię pochodzi od szafiru. Jajo Eragon wziął najpierw za zwykły kamień.
+er03|easy|Jak nazywa się zły król z „Eragona”?|Galbatorix|Durza|Morzan|Ajihad|Sam był kiedyś Jeźdźcem, a po stracie smoka oszalał i zniszczył cały zakon.
+er04|easy|Jak nazywa się kraina, w której toczy się akcja „Eragona”?|Alagaësia|Śródziemie|Narnia|Westeros|Góry i lasy autor wzorował na okolicach swojego domu w stanie Montana.
+er05|medium|Kto jest pierwszym nauczycielem Eragona?|Brom|Oromis|Murtagh|Orik|Uchodzi za wioskowego bajarza, a okazuje się dawnym Jeźdźcem.
+er06|medium|Co znaczy słowo „brisingr” w pradawnej mowie?|Ogień|Smok|Miecz|Przyjaciel|To pierwsze zaklęcie Eragona, a zarazem tytuł trzeciego tomu. Wzięto je ze staronordyckiego.
+er07|medium|Jak ma na imię kuzyn Eragona?|Roran|Murtagh|Garrow|Horst|Prosty wieśniak prowadzi całą wioskę przez góry, a walczy zwykłym młotem.
+er08|medium|Kto dosiada czerwonego smoka Ciernia?|Murtagh|Galbatorix|Arya|Brom|Został zmuszony do służby królowi przysięgą w pradawnej mowie.
+er09|medium|Jaki tytuł nosi drugi tom cyklu, po „Eragonie”?|Najstarszy|Brisingr|Dziedzictwo|Smoczy Jeździec|Cykl planowano jako trylogię, ale ostatnia część tak się rozrosła, że podzielono ją na dwie.
+er10|medium|Jakiej rasy jest Arya?|Elfką|Człowiekiem|Krasnoludem|Urgalką|To ona przeniosła magią jajo Saphiry, które znalazł Eragon.
+er11|medium|Kto zagrał Broma w filmie „Eragon” z 2006 roku?|Jeremy Irons|John Malkovich|Sean Connery|Ian McShane|Malkovich zagrał króla. Film tak rozczarował fanów, że nie nakręcono dalszych części.
+er12|hard|Z jakiej wioski pochodzi Eragon?|Z Carvahall|Z Teirmu|Z Farthen Dûr|Z Ellesméry|Leży w dolinie Palancar. Farthen Dûr to siedziba krasnoludów, a Ellesméra elfów.

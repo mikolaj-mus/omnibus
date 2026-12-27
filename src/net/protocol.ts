@@ -1,6 +1,6 @@
 import type { GameView } from '../game/engine';
 
-export const VERSION = 1;
+export const VERSION = 2;
 export const NAME_MAX = 20;
 export const PING_MS = 3_000;
 export const LOST_MS = 15_000;

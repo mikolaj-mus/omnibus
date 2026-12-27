@@ -1,0 +1,8 @@
+ff01|easy|Kto jest głównym bohaterem „Final Fantasy VII”?|Cloud Strife|Squall Leonhart|Tidus|Zidane Tribal|Najemnik z ogromnym mieczem długo żyje z fałszywymi wspomnieniami o własnej przeszłości.
+ff02|easy|Kto jest głównym przeciwnikiem w „Final Fantasy VII”?|Sephiroth|Kefka|Kuja|Seymour|Jego motyw muzyczny ma łaciński chór, co było nowością w grach.
+ff03|medium|Która bohaterka ginie z ręki Sephirotha?|Aerith|Tifa|Yuffie|Yuna|Ta scena z 1997 roku wstrząsnęła graczami. Przez lata krążyły plotki, że można ją uratować.
+ff04|easy|Jak nazywają się wielkie ptaki, na których jeździ się w „Final Fantasy”?|Chocobo|Moogle|Kaktusy|Tonberry|Zwykle są żółte. Pojawiły się w drugiej części z 1988 roku.
+ff05|medium|Kto skomponował muzykę do większości pierwszych części serii?|Nobuo Uematsu|Koji Kondo|Yoko Shimomura|Joe Hisaishi|Jest samoukiem. „One-Winged Angel” grają dziś wielkie orkiestry na całym świecie.
+ff06|medium|Jak nazywają się puchate stworki z czerwonym pomponem na głowie?|Moogle|Chocobo|Slime|Goomba|Ich nazwa łączy japońskie słowa oznaczające kreta i nietoperza. Mówią „kupo”.
+ff07|medium|Kto jest głównym bohaterem „Final Fantasy X”?|Tidus|Cloud|Vaan|Noctis|To gwiazda blitzballa, podwodnego sportu. Była to pierwsza część z nagranymi dialogami.
+ff08|medium|W którym roku ukazała się pierwsza część „Final Fantasy”?|1987|1980|1992|1997|Ukazała się na konsolę Famicom. W USA wyszła dopiero trzy lata później.

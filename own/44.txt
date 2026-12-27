@@ -1,0 +1,10 @@
+ze01|easy|Kto jest głównym twórcą „The Legend of Zelda”, obok Takashiego Tezuki?|Shigeru Miyamoto|Hideo Kojima|Satoru Iwata|Masahiro Sakurai|Inspiracją były wycieczki z dzieciństwa po lasach i jaskiniach koło Kioto. Stworzył też Mario.
+ze02|easy|Jak nazywa się główny przeciwnik w serii „The Legend of Zelda”?|Ganon|Bowser|Ridley|Sephiroth|W ludzkiej postaci nosi imię Ganondorf i pochodzi z ludu Gerudo.
+ze03|easy|Jak nazywa się królestwo, w którym zwykle toczy się akcja serii?|Hyrule|Termina|Lordran|Alefgard|Nazwa pochodzi od bogini Hylii. Większość gier dzieje się w różnych epokach tej samej krainy.
+ze04|medium|Którą część Triforce’a nosi Link?|Odwagę|Mądrość|Moc|Nadzieję|Mądrość należy do Zeldy, a moc do Ganona.
+ze05|medium|Jak nazywa się klacz Linka?|Epona|Agro|Roach|Płotka|Epona była celtycką boginią koni. Płotka to klacz Wiedźmina.
+ze06|medium|W którym roku ukazała się pierwsza „The Legend of Zelda”?|1986|1981|1990|1995|Jako jedna z pierwszych gier na konsolę pozwalała zapisać postęp.
+ze07|medium|Na jaką konsolę, oprócz Wii U, ukazało się w 2017 roku „Breath of the Wild”?|Nintendo Switch|Nintendo 3DS|PlayStation 4|GameCube|Gra pojawiła się w dniu premiery konsoli. W USA sprzedało się na początku więcej egzemplarzy gry niż samych Switchy.
+ze08|medium|Jaki tytuł ma kontynuacja „Breath of the Wild”?|Tears of the Kingdom|Skyward Sword|Echoes of Wisdom|Twilight Princess|W ciągu trzech dni od premiery w 2023 roku sprzedano ponad 10 milionów egzemplarzy.
+ze09|medium|Czym żywią się Goroni?|Skałami|Rybami|Owocami|Światłem|To przyjazny lud mieszkający przy wulkanach. Potrafią zwinąć się w kulę i toczyć.
+ze10|easy|Jak nazywa się legendarny miecz Linka?|Master Sword|Buster Sword|Excalibur|Frostmourne|Zło nie może go dotknąć. Buster Sword to miecz Clouda z „Final Fantasy VII”.

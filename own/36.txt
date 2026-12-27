@@ -1,0 +1,16 @@
+lo01|easy|Kto wykuł Jedyny Pierścień?|Sauron|Saruman|Celebrimbor|Gandalf|Zrobił to w ogniu Orodruiny, by panować nad pozostałymi Pierścieniami. Celebrimbor stworzył trzy pierścienie elfów.
+lo02|easy|Jak naprawdę nazywał się Gollum?|Sméagol|Déagol|Gríma|Isildur|Udusił krewnego Déagola, by zabrać mu znaleziony Pierścień. Przydomek wziął się od gulgotania w gardle.
+lo03|easy|Ilu członków liczyła Drużyna Pierścienia?|9|7|8|12|Tylu, ilu było Czarnych Jeźdźców. W Drużynie szło czterech hobbitów, dwóch ludzi, elf, krasnolud i czarodziej.
+lo04|medium|Jak nazywa się miecz Aragorna, przekuty z odłamków Narsila?|Andúril|Glamdring|Orkrist|Żądło|Narsilem Isildur odciął Sauronowi palec z Pierścieniem. Glamdring należał do Gandalfa.
+lo05|medium|Z jakim potworem Gandalf walczy na moście w Morii?|Z Balrogiem|Z trollem|Ze smokiem|Z Nazgûlem|Krasnoludy obudziły go, kopiąc zbyt głęboko w poszukiwaniu mithrilu.
+lo06|medium|Kto zabija Czarnoksiężnika z Angmaru na polach Pelennoru?|Éowina|Aragorn|Faramir|Gandalf|Przepowiednia mówiła, że nie zginie z ręki męża. Pomógł jej hobbit Merry.
+lo07|easy|Kto zagrał Gandalfa w filmach Petera Jacksona?|Ian McKellen|Christopher Lee|Ian Holm|Michael Gambon|Christopher Lee sam marzył o tej roli, a dostał Sarumana. Jako jedyny z obsady spotkał kiedyś Tolkiena.
+lo08|medium|Ile Oscarów zdobył „Powrót króla”?|11|4|8|14|Wygrał we wszystkich kategoriach, w których był nominowany. Tyle samo statuetek mają tylko „Ben-Hur” i „Titanic”.
+lo09|easy|Kto zagrał Golluma w technice przechwytywania ruchu?|Andy Serkis|Elijah Wood|Doug Jones|Dominic Monaghan|Głos wymyślił, naśladując własnego kota krztuszącego się kłakiem.
+lo10|medium|Ilu krasnoludów wyrusza z Bilbem w „Hobbicie”?|13|7|9|12|Prowadził ich Thorin Dębowa Tarcza. Bilba dobrano także po to, by uniknąć pechowej trzynastki.
+lo11|medium|Jak nazywa się pajęczyca, która atakuje Froda?|Szeloba|Ungolianta|Aragoga|Szagrat|W oryginale to Shelob, od „she” (ona) i dawnego „lob” (pająk).
+lo12|medium|Jaki był zawód J.R.R. Tolkiena?|Profesor filologii w Oksfordzie|Lekarz wojskowy|Dziennikarz „Timesa”|Pastor|Tolkien najpierw wymyślał języki, a dopiero potem świat, w którym można by nimi mówić.
+lo13|medium|Jak nazywa się koń Gandalfa?|Cienistogrzywy|Bill|Asfaloth|Hasufel|To władca koni z Rohanu, który nie nosił siodła ani uzdy.
+lo14|hard|Które urodziny świętuje Bilbo na początku „Władcy Pierścieni”?|111.|99.|100.|133.|Tego samego dnia Frodo kończył 33 lata, czyli osiągał u hobbitów pełnoletność.
+lo15|medium|Kto jest ojcem Legolasa?|Thranduil|Elrond|Celeborn|Haldir|To król elfów z Mrocznej Puszczy, który w „Hobbicie” uwięził krasnoludów.
+lo16|hard|Kto jako pierwszy przełożył „Władcę Pierścieni” na polski?|Maria Skibniewska|Jerzy Łoziński|Andrzej Polkowski|Irena Tuwim|Przekład ukazał się w latach 1961-1963, jako jeden z pierwszych na świecie.

@@ -1,5 +1,5 @@
 import data from '../data/questions.pl.json';
-import { CATEGORIES } from './categories';
+import { CATEGORIES, groupOf } from './categories';
 import { ROUNDS, shuffle, type Question } from './engine';
 
 export const QUESTIONS = data as Question[];
@@ -7,7 +7,8 @@ const KEY = 'omnibus.widziane';
 
 /**
  * Losuje pytania tak, by kategorie się nie powtarzały, dopóki są inne do wyboru,
- * a pytania widziane niedawno trafiały do gry na końcu (najstarsze najpierw).
+ * a wiele światów fantasy nie wyparło zwykłej wiedzy (każda grupa światów liczy się
+ * w losowaniu jak jedna kategoria), a pytania widziane niedawno trafiały do gry na końcu (najstarsze najpierw).
  */
 export function pickQuestions(
   pool: Question[], cats: number[], seen: string[] = [], count = ROUNDS, rnd: () => number = Math.random,
@@ -16,11 +17,23 @@ export function pickQuestions(
   const byCat = new Map<number, Question[]>();
   for (const q of shuffle(pool, rnd)) if (cats.includes(q.cat)) byCat.set(q.cat, [...(byCat.get(q.cat) ?? []), q]);
   for (const list of byCat.values()) list.sort((a, b) => (age.get(a.id) ?? 0) - (age.get(b.id) ?? 0));
+  const slots = new Map<string, number[]>();
+  for (const c of shuffle([...byCat.keys()], rnd)) {
+    const g = groupOf(c);
+    const key = g === 'main' ? String(c) : g;
+    slots.set(key, [...(slots.get(key) ?? []), c]);
+  }
   const out: Question[] = [];
   while (out.length < count) {
-    const open = shuffle([...byCat.keys()], rnd).filter((c) => byCat.get(c)!.length > 0);
+    const open = shuffle([...slots.keys()], rnd).filter((s) => slots.get(s)!.length > 0);
     if (open.length === 0) break;
-    for (const c of open) if (out.length < count) out.push(byCat.get(c)!.shift()!);
+    for (const s of open) {
+      if (out.length >= count) break;
+      const cats = slots.get(s)!;
+      const c = cats.shift()!;
+      out.push(byCat.get(c)!.shift()!);
+      if (byCat.get(c)!.length > 0) cats.push(c);
+    }
   }
   return out;
 }

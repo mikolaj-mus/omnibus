@@ -1,0 +1,13 @@
+oz01|easy|Kto napisał „Czarnoksiężnika z Oz”?|L. Frank Baum|Lewis Carroll|J.M. Barrie|Mark Twain|Nazwę krainy miał wziąć z szuflady w segregatorze, oznaczonej literami O-Z.
+oz02|easy|Z jakiego stanu pochodzi Dorotka?|Z Kansas|Z Teksasu|Z Ohio|Z Nebraski|„Toto, chyba nie jesteśmy już w Kansas” to jeden z najsłynniejszych cytatów w historii kina.
+oz03|easy|Kto zagrał Dorotkę w filmie z 1939 roku?|Judy Garland|Shirley Temple|Vivien Leigh|Deanna Durbin|Miała 16 lat i musiała grać młodszą. Studio rozważało też małą gwiazdę Shirley Temple.
+oz04|easy|O co prosi czarnoksiężnika Strach na Wróble?|O rozum|O serce|O odwagę|O dom|A przecież to on ma w drodze najlepsze pomysły. Podobnie jest z pozostałymi towarzyszami.
+oz05|easy|O co prosi czarnoksiężnika Blaszany Drwal?|O serce|O rozum|O odwagę|O siłę|Pierwszy odtwórca roli trafił do szpitala, bo do makijażu użyto pyłu aluminiowego.
+oz06|easy|Czego brakuje Lwu?|Odwagi|Grzywy|Rozumu|Serca|Kostium w filmie zrobiono z prawdziwej lwiej skóry i ważył około 40 kilogramów.
+oz07|easy|Jakiego koloru jest droga prowadząca do Szmaragdowego Grodu?|Żółtego|Czerwonego|Zielonego|Białego|„Goodbye Yellow Brick Road” śpiewał później Elton John.
+oz08|medium|Jakiego koloru były pantofelki Dorotki w książce?|Srebrne|Rubinowe|Złote|Szmaragdowe|W filmie zmieniono je na rubinowe, by lepiej wyglądały w Technicolorze. Jedną parę skradziono z muzeum i odzyskano po 13 latach.
+oz09|easy|Co unicestwia Złą Czarownicę z Zachodu?|Woda|Ogień|Światło słońca|Srebro|Dorotka oblewa ją przypadkiem, wylewając wiadro.
+oz10|medium|Jaki musical opowiada historię czarownic z Oz?|Wicked|Hamilton|Cats|Into the Woods|Imię Elphaba utworzono od inicjałów autora książki: L.F.B.
+oz11|medium|Kto zagrał Elphabę w filmie „Wicked” z 2024 roku?|Cynthia Erivo|Ariana Grande|Idina Menzel|Halle Bailey|Ariana Grande zagrała Glindę. Obie śpiewały na planie na żywo.
+oz12|medium|W którym roku ukazała się książka „Czarnoksiężnik z Oz”?|1900|1865|1922|1939|Baum napisał jeszcze trzynaście tomów, choć kilka razy próbował zakończyć cykl.
+oz13|easy|Co przenosi dom Dorotki do krainy Oz?|Trąba powietrzna|Powódź|Balon|Trzęsienie ziemi|Filmowe tornado zrobiono z dziesięciometrowej muślinowej tuby.

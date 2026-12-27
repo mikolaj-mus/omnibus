@@ -1,0 +1,6 @@
+wc01|easy|Jak nazywał się książę, który stał się Królem Liszem?|Arthas|Uther|Varian|Anduin|Zdobywając przeklęty miecz Frostmourne, stracił duszę. Potem zabił własnego ojca.
+wc02|easy|Jakie dwie frakcje walczą ze sobą w „World of Warcraft”?|Przymierze i Horda|Imperium i Rebelia|Światło i Cień|Północ i Południe|Do Przymierza należą między innymi ludzie i krasnoludy, a do Hordy orkowie i taureni.
+wc03|medium|Jak nazywa się stolica orków?|Orgrimmar|Stormwind|Ironforge|Undercity|Miasto nazwano na cześć wodza Orgrima Doomhammera.
+wc04|easy|Jaka firma stworzyła „Warcrafta”?|Blizzard|BioWare|Bethesda|Riot Games|Firma nazywała się na początku Silicon & Synapse. Stworzyła też „Diablo” i „StarCrafta”.
+wc05|medium|Kto wyreżyserował film „Warcraft: Początek” z 2016 roku?|Duncan Jones|Peter Jackson|Zack Snyder|Guillermo del Toro|Jones jest synem Davida Bowiego. Film zarobił najwięcej w Chinach.
+wc06|medium|Jak nazywa się świat, w którym toczy się akcja „Warcrafta”?|Azeroth|Runeterra|Sanktuarium|Tamriel|Orkowie przybyli do niego przez Mroczny Portal ze zniszczonego świata Draenor.

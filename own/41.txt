@@ -1,0 +1,12 @@
+ll01|easy|Jaka firma stworzyła „League of Legends”?|Riot Games|Blizzard|Valve|Epic Games|Studio działa w Los Angeles, a jego głównym właścicielem jest chiński Tencent. Wydało też „Valoranta”.
+ll02|easy|Jak nazywa się świat, w którym mieszkają bohaterowie „League of Legends”?|Runeterra|Azeroth|Tamriel|Faerûn|Dzieli się na krainy, takie jak Demacia, Noxus i Ionia.
+ll03|easy|Ilu graczy liczy drużyna w standardowym meczu „League of Legends”?|5|3|4|6|Role to górna aleja, dżungla, środkowa aleja, strzelec i wsparcie.
+ll04|medium|Które siostry są głównymi bohaterkami serialu „Arcane”?|Vi i Jinx|Ashe i Sejuani|Kayle i Morgana|Katarina i Cassiopeia|Serial zdobył Emmy dla najlepszej animacji jako pierwsza produkcja platformy streamingowej.
+ll05|medium|Jakie studio animowało serial „Arcane”?|Fortiche|Pixar|DreamWorks|Laika|Francuzi robili wcześniej teledyski dla Riot Games, między innymi „Get Jinxed”.
+ll06|easy|Jaką budowlę trzeba zniszczyć, by wygrać mecz?|Nexus|Inhibitor|Wieżę|Fontannę|Po drodze trzeba zniszczyć wieże i co najmniej jeden inhibitor.
+ll07|medium|Jaki potwór daje drużynie jedno z najsilniejszych wzmocnień w grze?|Baron Nashor|Kraken|Hydra|Behemot|„Nashor” to anagram słowa „Roshan”, imienia potwora z konkurencyjnej „Doty”.
+ll08|medium|Ile ogonów ma Ahri?|9|1|3|7|Postać oparto na legendach o lisicy, która przybiera postać kobiety. W Korei zwie się ona gumiho.
+ll09|medium|Jak nazywa się wirtualny zespół popowy złożony z postaci „League of Legends”?|K/DA|Blackpink|Pentakill|True Damage|Utwór „Pop/Stars” z 2018 roku ma setki milionów wyświetleń. Pentakill to z kolei zespół metalowy.
+ll10|medium|Pod jakim pseudonimem gra Lee Sang-hyeok, najsłynniejszy gracz „League of Legends”?|Faker|Uzi|Caps|Doublelift|Koreańczyk od początku kariery gra w T1 i zdobył z nim kilka tytułów mistrza świata.
+ll11|medium|Jak nazywa się brat Yasuo?|Yone|Zed|Shen|Master Yi|Yone zginął w pojedynku z bratem, a potem powrócił jako osobny bohater w masce demona.
+ll12|medium|Kto jest siostrą Garena?|Lux|Fiora|Quinn|Sona|Lux ukrywa swoją magię, bo w Demacii jest ona zakazana.
