@@ -1,0 +1,64 @@
+hp01|easy|Pod jakim adresem mieszkają Dursleyowie?|Privet Drive 4|Grimmauld Place 12|Privet Drive 7|Spinner’s End 3|Na kopercie pierwszego listu z Hogwartu dopisano nawet „komórka pod schodami”.
+hp02|easy|Jak nazywa się sowa Harry’ego?|Hedwiga|Errol|Świstoświnka|Hermes|Śnieżną sowę kupił Harry’emu Hagrid na jedenaste urodziny. Imię chłopiec znalazł w „Historii magii”.
+hp03|easy|Z którego peronu odjeżdża ekspres do Hogwartu?|9 i 3/4|7 i 1/2|10 i 1/4|8 i 2/3|Na prawdziwym dworcu King’s Cross stoi dziś wózek bagażowy wbity w ścianę, a fani czekają w kolejce na zdjęcie.
+hp04|easy|Jak naprawdę nazywa się Lord Voldemort?|Tom Marvolo Riddle|Salazar Slytherin|Gellert Grindelwald|Barty Crouch|Angielskie „Tom Marvolo Riddle” to anagram zdania „I am Lord Voldemort”, czyli „Jestem Lord Voldemort”.
+hp05|easy|Jakie zwierzę jest symbolem Hufflepuffu?|Borsuk|Orzeł|Lew|Wąż|Dom założyła Helga Hufflepuff, która ceniła pracowitość i lojalność. Newt Skamander też był Puchonem.
+hp06|easy|Kto założył dom Slytherin?|Salazar|Godryk|Severus|Marvolo|Salazar Slytherin chciał uczyć tylko dzieci z rodów czarodziejów. Po kłótni opuścił szkołę, zostawiając Komnatę Tajemnic.
+hp07|easy|Jak nazywa się domowy skrzat, którego Harry podstępem uwolnił od Malfoyów?|Zgredek|Stworek|Mrużka|Gryfek|Harry ukrył skarpetkę w dzienniku Riddle’a. Skrzat jest wolny, gdy pan podaruje mu ubranie.
+hp08|easy|Które zaklęcie rozbraja przeciwnika?|Expelliarmus|Lumos|Alohomora|Accio|To ulubione zaklęcie Harry’ego. Użył go nawet w ostatnim pojedynku z Voldemortem.
+hp09|easy|Które zaklęcie zapala światło na końcu różdżki?|Lumos|Nox|Accio|Reparo|Od łacińskiego „lumen”, światło. Gasi je zaklęcie „Nox”, czyli „noc”.
+hp10|easy|Do czego służy zaklęcie „Alohomora”?|Otwiera zamki|Przywołuje przedmioty|Naprawia rzeczy|Unosi przedmioty|Hermiona otworzyła nim drzwi na trzecim piętrze, za którymi czekał Puszek.
+hp11|medium|Ile sykli wart jest jeden galeon?|17|12|20|29|Sykl to z kolei 29 knutów. Dziwne przeliczniki żartują z dawnych brytyjskich pieniędzy.
+hp12|easy|Jak nazywa się bank czarodziejów?|Bank Gringotta|Bank Ollivandera|Bank Borgina|Bank Fortescue|Prowadzą go gobliny, a najgłębsze skarbce mają strzec smoki.
+hp13|medium|Jaki przedmiot leżał w skrytce 713 u Gringotta?|Kamień Filozoficzny|Miecz Gryffindora|Peleryna Niewidka|Zmieniacz Czasu|Hagrid zabrał go w dniu, w którym Harry kupował różdżkę. Tego samego dnia włamano się do pustej już skrytki.
+hp14|medium|Kto stworzył Kamień Filozoficzny?|Nicolas Flamel|Merlin|Albus Dumbledore|Paracelsus|Flamel istniał naprawdę: był paryskim skrybą z przełomu XIV i XV wieku. Legendę alchemika dopisano mu po śmierci.
+hp15|easy|Jaki przedmiot przydziela uczniów do domów?|Tiara Przydziału|Czara Ognia|Myślodsiewnia|Zwierciadło Ain Eingarp|Należała do Godryka Gryffindora. Zastanawiała się, czy nie wysłać Harry’ego do Slytherinu.
+hp16|medium|Co pokazuje Zwierciadło Ain Eingarp?|Najskrytsze pragnienie serca|Przyszłość|Prawdziwych wrogów|Dzień śmierci|Nazwa czytana od tyłu to „pragnienia”. Harry zobaczył w nim swoich rodziców.
+hp17|easy|Ilu zawodników liczy drużyna quidditcha?|7|6|9|11|To trzech ścigających, dwóch pałkarzy, obrońca i szukający.
+hp18|medium|Ile punktów w quidditchu daje gol strzelony kaflem?|10|1|5|50|Złoty znicz daje 150, dlatego schwytanie go zwykle przesądza wynik.
+hp19|medium|Jak nazywa się miotła, którą Harry dostał od Syriusza?|Błyskawica|Nimbus 2000|Nimbus 2001|Zmiataczka 7|Prezent przyszedł anonimowo, więc profesor McGonagall zabrała go do zbadania pod kątem zaklęć.
+hp20|easy|Jaki potwór żył w Komnacie Tajemnic?|Bazyliszek|Trójgłowy pies|Akromantula|Smok|Spojrzenie bazyliszka zabija, ale ofiary widziały je tylko w odbiciu, więc zostały spetryfikowane.
+hp21|medium|Jak nazywa się olbrzymi pająk wyhodowany przez Hagrida?|Aragog|Norbert|Kieł|Hardodziob|To akromantula, która potrafi mówić. Hagrid trzymał ją jako uczeń i przez to go wyrzucono.
+hp22|medium|Kto otworzył Komnatę Tajemnic w drugim tomie, będąc pod wpływem dziennika?|Ginny Weasley|Draco Malfoy|Luna Lovegood|Percy Weasley|Dziennik podrzucił jej Lucjusz Malfoy w księgarni. Duch Riddle’a stopniowo przejmował nad nią kontrolę.
+hp23|easy|Jaką postać przybiera patronus Harry’ego?|Jelenia|Łani|Wydry|Feniksa|To kształt, jaki przybierał jego ojciec James. Harry długo sądził, że nad jeziorem uratował go właśnie on.
+hp24|medium|Jaką postać ma patronus Severusa Snape’a?|Łani|Nietoperza|Węża|Kruka|Taki sam patronus miała Lily, matka Harry’ego. To dowód, że Snape kochał ją przez całe życie.
+hp25|medium|Jakim zwierzęciem jest patronus Hermiony?|Wydrą|Kotem|Zającem|Łabędziem|Wydra to ulubione zwierzę J.K. Rowling. Zając jest patronusem Luny.
+hp26|easy|Co profesor Lupin poleca jeść po spotkaniu z dementorem?|Czekoladę|Czosnek|Miód|Chleb|Dementorzy wysysają szczęście. Rowling przyznała, że wzorowała ich na własnej depresji.
+hp27|easy|Kim jest profesor Remus Lupin?|Wilkołakiem|Wampirem|Półolbrzymem|Duchem|Zdradza to nazwisko: „lupus” to po łacinie wilk, a Remusa według legendy wykarmiła wilczyca.
+hp28|medium|Kto miał przydomek Glizdogon?|Peter Pettigrew|Remus Lupin|Syriusz Black|James Potter|Przez dwanaście lat ukrywał się jako Parszywek, szczur Weasleyów.
+hp29|medium|W jakie zwierzę zmieniał się Syriusz Black?|W psa|W szczura|W jelenia|W wilka|Stąd przydomek Łapa. Syriusz to też najjaśniejsza gwiazda w gwiazdozbiorze Wielkiego Psa.
+hp30|medium|Jaki przedmiot pozwalał Hermionie chodzić na kilka lekcji naraz?|Zmieniacz Czasu|Myślodsiewnia|Wygaszacz|Świstoklik|Dzięki niemu uratowano też Hardodzioba i Syriusza.
+hp31|easy|Jak nazywa się kot Hermiony?|Krzywołap|Pani Norris|Parszywek|Kieł|Kot od razu wyczuł, że szczur Rona nie jest zwykłym szczurem.
+hp32|easy|Kto stworzył Mapę Huncwotów?|James Potter i jego przyjaciele|Fred i George Weasleyowie|Albus Dumbledore|Założyciele Hogwartu|Autorzy podpisali się jako Lunatyk, Glizdogon, Łapa i Rogacz. Bliźniacy ukradli ją z biura Filcha.
+hp33|easy|Kto poza Harrym reprezentował Hogwart w Turnieju Trójmagicznym?|Cedrik Diggory|Oliver Wood|Neville Longbottom|Roger Davies|Harry i Cedrik razem chwycili puchar, który okazał się świstoklikiem prowadzącym na cmentarz.
+hp34|medium|Do której szkoły chodził Wiktor Krum?|Durmstrang|Beauxbatons|Ilvermorny|Hogwart|Nazwa nawiązuje do „Sturm und Drang”, niemieckiego nurtu literackiego „burzy i naporu”.
+hp35|hard|Z jakim smokiem walczył Harry w Turnieju Trójmagicznym?|Z rogogonem węgierskim|Ze szwedzkim krótkopyskim|Z chińskim ogniomiotem|Z walijskim zielonym|Harry przywołał zaklęciem Accio swoją miotłę i zwabił smoczycę w górę. Szwedzkiego smoka dostał Cedrik.
+hp36|hard|W co zmienia się dziennikarka Rita Skeeter?|W żuka|W osę|W mysz|W srokę|Była nielegalnym animagiem i podsłuchiwała jako owad. Hermiona zamknęła ją w słoiku.
+hp37|medium|Kto w „Czarze Ognia” podszywał się pod Szalonookiego Moody’ego?|Barty Crouch junior|Peter Pettigrew|Igor Karkarow|Lucjusz Malfoy|Przez cały rok pił eliksir wielosokowy z piersiówki. Prawdziwy Moody leżał w kufrze.
+hp38|easy|Jaki eliksir pozwala przybrać wygląd innej osoby?|Wielosokowy|Veritaserum|Amortencja|Felix Felicis|Trzeba dodać cząstkę tej osoby, na przykład włos. Hermiona przez pomyłkę użyła kociego.
+hp39|medium|Co daje eliksir Felix Felicis?|Szczęście|Niewidzialność|Siłę|Miłość|Harry udał, że dolał go Ronowi do soku. Kolega uwierzył i zagrał doskonale.
+hp40|medium|Jak działa Veritaserum?|Zmusza do mówienia prawdy|Usypia|Leczy rany|Wymazuje pamięć|„Veritas” to po łacinie prawda. Trzy krople wystarczą, by wyznać największe sekrety.
+hp41|medium|Gdzie mieściła się kwatera główna Zakonu Feniksa w piątym tomie?|Grimmauld Place 12|W Norze|W Hogsmeade|W Dolinie Godryka|To rodzinny dom Syriusza. Ukrywało go zaklęcie Fideliusa, a na ścianie wrzeszczał portret jego matki.
+hp42|easy|Kto był nauczycielem obrony przed czarną magią w piątym tomie?|Dolores Umbridge|Gilderoy Lockhart|Remus Lupin|Horacy Slughorn|Za karę kazała pisać Harry’emu piórem, które wycinało słowa na jego dłoni.
+hp43|medium|Jak nazywała się tajna grupa uczniów ćwiczących z Harrym obronę?|Gwardia Dumbledore’a|Zakon Feniksa|Klub Ślimaka|Brygada Inkwizycyjna|Spotykali się w Pokoju Życzeń, a o terminach informowały zaczarowane fałszywe galeony.
+hp44|medium|Kto zabił Syriusza Blacka?|Bellatriks Lestrange|Lord Voldemort|Lucjusz Malfoy|Peter Pettigrew|Bellatriks była jego kuzynką. Syriusz wpadł za zasłonę w Departamencie Tajemnic.
+hp45|hard|Jak nazywa się przyrodni brat Hagrida?|Graup|Karkus|Golgomat|Ragnok|To olbrzym, choć jak na swój gatunek niski. Hagrid ukrywał go w Zakazanym Lesie.
+hp46|medium|Jak nazywa się czasopismo wydawane przez ojca Luny Lovegood?|„Żongler”|„Prorok Codzienny”|„Czarownica”|„Quidditch Dziś”|Pismo słynie z niestworzonych historii, ale to ono wydrukowało prawdziwy wywiad z Harrym.
+hp47|easy|Kim był Książę Półkrwi?|Severusem Snape’em|Tomem Riddle’em|Syriuszem Blackiem|Horacym Slughornem|Jego matka nosiła panieńskie nazwisko Prince, czyli „książę”, a ojciec był mugolem.
+hp48|easy|Kto zabił Albusa Dumbledore’a?|Severus Snape|Draco Malfoy|Bellatriks Lestrange|Lord Voldemort|Dumbledore sam go o to poprosił, bo i tak umierał od klątwy z pierścienia.
+hp49|medium|Jak nazywa się przedmiot, w którym czarodziej ukrył część duszy?|Horkruks|Świstoklik|Fałszoskop|Bezoar|By go stworzyć, trzeba popełnić morderstwo. Jednym z nich był nieświadomie sam Harry.
+hp50|medium|Który przedmiot NIE jest jednym z Insygniów Śmierci?|Miecz Gryffindora|Czarna Różdżka|Kamień Wskrzeszenia|Peleryna Niewidka|Według baśni Śmierć podarowała trzy Insygnia braciom Peverell. Peleryna trafiła w końcu do Harry’ego.
+hp51|medium|Kto zabił węża Nagini?|Neville Longbottom|Ron Weasley|Harry Potter|Hermiona Granger|Neville wyciągnął miecz Gryffindora z płonącej Tiary Przydziału. Był to ostatni horkruks.
+hp52|medium|Rdzeniem różdżki Harry’ego jest pióro feniksa. Jak nazywał się ten feniks?|Faweks|Fenrir|Hardodziob|Errol|Drugie jego pióro trafiło do różdżki Voldemorta. Imię upamiętnia Guya Fawkesa, uczestnika spisku prochowego.
+hp53|hard|Z jakiego drewna zrobiono różdżkę Harry’ego?|Z ostrokrzewu|Z cisu|Z dębu|Z wierzby|Cis to drewno różdżki Voldemorta. W tradycji ostrokrzew odpędza zło, a cis kojarzy się ze śmiercią.
+hp54|medium|Kogo Dumbledore pokonał w słynnym pojedynku w 1945 roku?|Grindelwalda|Voldemorta|Salazara Slytherina|Igora Karkarowa|W młodości byli bliskimi przyjaciółmi. Po walce Dumbledore przejął Czarną Różdżkę.
+hp55|medium|Jak nazywają się synowie Harry’ego?|James i Albus|Syriusz i Remus|Fred i Artur|Hugo i Scorpius|To James Syriusz i Albus Severus. Córka nosi imiona Lily Luna.
+hp56|easy|Jak nazywa się poltergeist mieszkający w Hogwarcie?|Irytek|Krwawy Baron|Gruby Mnich|Prawie Bezgłowy Nick|Irytek nie jest duchem zmarłego. Boi się tylko Krwawego Barona, a w filmach w ogóle go nie ma.
+hp57|medium|Czego uczy profesor Sybilla Trelawney?|Wróżbiarstwa|Astronomii|Zielarstwa|Numerologii|Uchodzi za oszustkę, ale to ona wygłosiła prawdziwą przepowiednię o Harrym i Voldemorcie.
+hp58|easy|Czego uczy profesor McGonagall?|Transmutacji|Eliksirów|Zaklęć|Historii magii|Sama jest animagiem i zmienia się w pręgowaną kotkę.
+hp59|medium|Kto przetłumaczył na polski siedem tomów „Harry’ego Pottera”?|Andrzej Polkowski|Maciej Słomczyński|Jerzy Łoziński|Piotr W. Cholewa|To on wymyślił polskie nazwy, takie jak Zgredek czy Krzywołap. Tłumaczył też „Opowieści z Narnii”.
+hp60|medium|W którym roku ukazało się pierwsze brytyjskie wydanie „Kamienia Filozoficznego”?|1997|1990|1995|2001|Pierwszy nakład w twardej oprawie liczył zaledwie 500 sztuk. Dziś kosztują na aukcjach fortunę.
+hp61|medium|Pod jakim pseudonimem J.K. Rowling pisze kryminały?|Robert Galbraith|Richard Bachman|Newt Skamander|Barbara Vine|Pierwszy z nich, „Wołanie kukułki”, zebrał dobre recenzje, zanim w 2013 roku wydało się, kto go napisał.
+hp62|hard|Ile zastosowań smoczej krwi odkrył Dumbledore?|12|7|10|21|Informacja widnieje na karcie z czekoladowej żaby. To z tej samej karty Harry poznał nazwisko Flamela.
+hp63|medium|Jak ma na imię ropucha Neville’a?|Teodora|Parszywek|Matylda|Pimpek|W oryginale to samiec o imieniu Trevor. Ciągle ucieka już od pierwszej podróży pociągiem.
+hp64|hard|Co produkuje firma, w której pracuje Vernon Dursley?|Świdry|Dywany|Opony|Parasole|Zakłady nazywają się Grunnings. W dniu, gdy zaczyna się historia, Vernon widzi po drodze ludzi w pelerynach.

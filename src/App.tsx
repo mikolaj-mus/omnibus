@@ -27,6 +27,7 @@ export function App() {
     const seat = code ? savedSeat(cleanCode(code)) : null;
     return code && seat ? new GuestSession(cleanCode(code), seat.name) : null;
   });
+  const [cats, setCats] = useState<number[]>([]);
   const [, redraw] = useReducer((n: number) => n + 1, 0);
 
   useEffect(() => { if (!session) return; const off = session.subscribe(redraw); redraw(); return off; }, [session]);
@@ -72,9 +73,9 @@ export function App() {
   }
 
   switch (screen.at) {
-    case 'home': return <Home go={(at) => setScreen(at === 'join' ? { at, code: '' } : { at })} />;
-    case 'solo': return <SoloSetup onBack={home} onStart={(cats, timed) => setSession(new SoloSession(cats, timed))} />;
-    case 'host': return <HostSetup onBack={home} onStart={(name) => setSession(new HostSession(name, []))} />;
+    case 'home': return <Home cats={cats} onCats={setCats} go={(at) => setScreen(at === 'join' ? { at, code: '' } : { at })} />;
+    case 'solo': return <SoloSetup cats={cats} onCats={setCats} onBack={home} onStart={(timed) => setSession(new SoloSession(cats, timed))} />;
+    case 'host': return <HostSetup onBack={home} onStart={(name) => setSession(new HostSession(name, cats))} />;
     case 'join':
       return (
         <Join key={screen.code} code={screen.code} onBack={home} onStart={(code, name) => {

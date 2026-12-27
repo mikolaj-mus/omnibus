@@ -1,5 +1,6 @@
 import { useState, type FormEvent } from 'react';
 import { CATEGORIES } from '../game/categories';
+import { QUESTIONS } from '../game/questions';
 import { CODE_LEN, NAME_MAX, cleanCode, cleanName } from '../net/protocol';
 import { getName, setName } from '../prefs';
 import { Back, Card, Logo } from '../ui';
@@ -8,7 +9,9 @@ export const ALL_CATS = CATEGORIES.map((c) => c.id);
 
 /** Pusty wybór oznacza wszystkie kategorie. */
 export function CategoryPicker({ value, onChange }: { value: number[]; onChange: (v: number[]) => void }) {
+  const n = value.length ? QUESTIONS.filter((q) => value.includes(q.cat)).length : QUESTIONS.length;
   return (
+    <>
     <div className="cats" role="group" aria-label="Kategorie">
       <button className="pill" aria-pressed={value.length === 0} onClick={() => onChange([])}>Wszystkie</button>
       {CATEGORIES.map((c) => (
@@ -18,22 +21,25 @@ export function CategoryPicker({ value, onChange }: { value: number[]; onChange:
         </button>
       ))}
     </div>
+    <p className="muted" role="status">{value.length ? 'Tylko wybrane kategorie' : 'Wszystkie kategorie'}. Liczba pytań: {n}.</p>
+    </>
   );
 }
 
-export function SoloSetup({ onBack, onStart }: { onBack: () => void; onStart: (cats: number[], timed: boolean) => void }) {
-  const [cats, setCats] = useState<number[]>([]);
+export function SoloSetup({ cats, onCats, onBack, onStart }: {
+  cats: number[]; onCats: (v: number[]) => void; onBack: () => void; onStart: (timed: boolean) => void;
+}) {
   const [timed, setTimed] = useState(true);
   return (
     <Card wide>
       <Back onClick={onBack}>Wróć</Back>
       <h1 className="small">Gra solo</h1>
-      <p className="muted">Wybierz kategorie. 10 rund, maksymalnie 55 punktów.</p>
-      <CategoryPicker value={cats} onChange={setCats} />
+      <p className="muted">Wybierz jedną lub kilka kategorii albo zagraj ze wszystkich. 10 rund, maksymalnie 55 punktów.</p>
+      <CategoryPicker value={cats} onChange={onCats} />
       <label className="check">
         <input type="checkbox" checked={timed} onChange={(e) => setTimed(e.target.checked)} /> Limit czasu: 20 sekund na ruch
       </label>
-      <button className="primary full" onClick={() => onStart(cats.length ? cats : ALL_CATS, timed)}>Zaczynamy →</button>
+      <button className="primary full" onClick={() => onStart(timed)}>Zaczynamy →</button>
     </Card>
   );
 }

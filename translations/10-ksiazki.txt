@@ -1,15 +1,12 @@
 f58a43|Autorką którego klasycznego horroru jest Mary Shelley?|Frankenstein|Dracula|Doktor Jekyll i pan Hyde|Legenda o Sennej Kotlinie
 a2bed3|Który poeta napisał „Balladę o więzieniu w Reading” po uwięzieniu za homoseksualizm?|=
 89b403|Jak nazywał się brat Sherlocka Holmesa?|Mycroft Holmes|Mederi Holmes|Martin Holmes|Herbert Holmes
-c9c307|Jak nazywał się ojciec Harry’ego Pottera?|James Potter|Joey Potter|Frank Potter|Albus Potter
 3cc202|Kto napisał „451 stopni Fahrenheita”?|Ray Bradbury|R. L. Stine|Isaac Asimov|Stephen King
-d042fb|Która z tych książek o Harrym Potterze NIE istnieje?|Harry Potter i Skrzat Domowy|Harry Potter i Komnata Tajemnic|Harry Potter i więzień Azkabanu|Harry Potter i Insygnia Śmierci
 988dd1|Ile Pierścieni Władzy otrzymali ludzie we „Władcy Pierścieni”?|=
 6928b0|Która powieść zaczyna się od zdania „Imię moje: Izmael”?|Moby Dick|Opowieść o dwóch miastach|Porwany za młodu|Wichrowe Wzgórza
 c07832|Do kogo w książkowym „Władcy Pierścieni” należy Asfaloth, koń niosący Froda do Rivendell?|Do Glorfindela|Do Arweny|Do Aragorna|Do Haldira
 fcaa1c|Shub-Niggurath to istota wymyślona przez J.R.R. Tolkiena we „Władcy Pierścieni”.|F
 f221d5|Która powieść ma podtytuł „Współczesny Prometeusz”?|Frankenstein|Dracula|Doktor Jekyll i pan Hyde|Legenda o Sennej Kotlinie
-cb3bfd|W którym hotelu w Edynburgu J.K. Rowling ukończyła ostatni tom „Harry’ego Pottera”?|=
 f774b7|„Rok 1984” George’a Orwella ukazał się w 1949 roku.|T
 568552|Skąd pochodzi Miś Paddington?|Z Peru|Z Indii|Z Islandii|Z Kanady
 9fb7ee|Jak rozbitkowie nazwali wyspę w „Tajemniczej wyspie” Juliusza Verne’a?|Wyspa Lincolna|Wyspa Vulcania|Wyspa Prometeusza|Wyspa Neptuna
@@ -20,7 +17,6 @@ aeb152|Kto napisał „Frankensteina”?|=
 3ba42f|Która z sióstr March z „Małych kobietek” wyszła za Lauriego?|=
 e145cc|Kto jest autorem cyklu „Pieśń lodu i ognia”?|=
 998e44|Jakim wężem był Kaa z „Księgi dżungli”?|Pytonem|Kobrą|Anakondą|Żmiją
-cc0b7a|W której książce o Harrym Potterze po raz pierwszy zniszczono horkruksa?|Komnata Tajemnic|Książę Półkrwi|Czara Ognia|Insygnia Śmierci
 200bb7|Kto napisał „Szkarłatną literę” (1850)?|=
 0cc82d|Kto napisał „Władcę much” (1954)?|William Golding|Stephen King|F. Scott Fitzgerald|George Orwell
 968e1d|Jaki jest drugi tom „Pieśni lodu i ognia” George’a R.R. Martina?|Starcie królów|Taniec ze smokami|Nawałnica mieczy|Uczta dla wron
@@ -28,17 +24,13 @@ cc0b7a|W której książce o Harrym Potterze po raz pierwszy zniszczono horkruks
 812232|Jak nazywał się okręt podwodny kapitana Nemo?|Nautilus|Neptun|Posejdon|Atlantyda
 8a5e96|W książkach Conan Doyle’a Sherlock Holmes nigdy nie mówi dokładnie „Elementarne, drogi Watsonie”.|T
 d8f123|Kto jest głównym bohaterem „Buszującego w zbożu”?|=
-6db95a|Co musi zrobić uczeń Hogwartu, by wejść do pokoju wspólnego Ravenclawu?|Odpowiedzieć na zagadkę|Wystukać rytm różdżką o beczki|Podać hasło|Zapukać w określonej kolejności
 252544|Jaki tytuł nosi czwarty tom „Mrocznej Wieży” Stephena Kinga?|Czarnoksiężnik i kryształ|Wilki z Calla|Serca Atlantydów|Mroczna połowa
 43eb16|Kto napisał „Zielone jajka i szynkę”?|Dr. Seuss|Beatrix Potter|Roald Dahl|A.A. Milne
 145b09|Kto napisał „Małego Księcia”?|=
-e118b1|Ile tomów liczy główny cykl o Harrym Potterze?|=
 c0fe24|Kto zabija Smauga w „Hobbicie”?|Bard|Bilbo Baggins|Gandalf Szary|Thorin Dębowa Tarcza
-6ba2ab|Jak wabi się trójgłowy pies z pierwszej części „Harry’ego Pottera”?|Puszek|Kieł|Pimpek|Łapa
 ead5de|Kto napisał „Myszy i ludzi”?|=
 66e20f|Który z tych pisarzy NIE urodził się w Anglii?|Arthur Conan Doyle|Graham Greene|H.G. Wells|Arthur C. Clarke
 a174fe|Kto napisał „Lęk i odrazę w Las Vegas”?|=
-de7b10|Na jakiej pozycji Harry Potter gra w quidditcha?|Szukający|Pałkarz|Ścigający|Obrońca
 ba4940|Kto napisał powieść „Dziecko Rosemary” (1967)?|=
 9f4533|Jak nazywa się smoczyca Eragona?|=
 b090f9|Jakie wydarzenia zainspirowały „Folwark zwierzęcy” Orwella?|Narodziny komunizmu i polityka Stalina|Rozwój Cesarstwa Japonii|Narodziny faszyzmu i rządy Hitlera|Nowy Ład Roosevelta

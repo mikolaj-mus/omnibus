@@ -1,0 +1,57 @@
+hf01|easy|Kto zagrał Hermionę Granger?|Emma Watson|Emma Stone|Bonnie Wright|Evanna Lynch|Miała wtedy dziewięć lat i wcześniej grała tylko w szkolnych przedstawieniach. W przerwie od kariery ukończyła Brown University.
+hf02|easy|Kto zagrał Rona Weasleya?|Rupert Grint|Tom Felton|Matthew Lewis|Harry Melling|Na przesłuchanie wysłał nagranie, na którym rapował przebrany za swoją nauczycielkę aktorstwa.
+hf03|easy|Kto zagrał Severusa Snape’a?|Alan Rickman|Gary Oldman|Jason Isaacs|Ralph Fiennes|Rowling zdradziła mu tajemnicę postaci na lata przed ostatnim tomem, by wiedział, jak ją grać.
+hf04|easy|Kto zagrał Lorda Voldemorta w dorosłej postaci od „Czary Ognia”?|Ralph Fiennes|Alan Rickman|David Thewlis|Jason Isaacs|Nos usuwano mu komputerowo klatka po klatce. Fiennes grał też komendanta w „Liście Schindlera”.
+hf05|easy|Kto zagrał Dracona Malfoya?|Tom Felton|Robert Pattinson|Rupert Grint|Jamie Campbell Bower|Felton ubiegał się najpierw o role Harry’ego i Rona. Przyznał, że nie czytał wtedy książek.
+hf06|easy|W którym roku odbyła się premiera pierwszego filmu o Harrym Potterze?|2001|1999|2003|2005|Miesiąc później do kin wszedł pierwszy „Władca Pierścieni”.
+hf07|easy|Ile filmów liczy główna seria o Harrym Potterze?|8|7|6|9|„Insygnia Śmierci” podzielono na dwie części. Seria powstawała przez około dziesięć lat.
+hf08|medium|Kto wyreżyserował dwa pierwsze filmy?|Chris Columbus|Alfonso Cuarón|Mike Newell|David Yates|Wcześniej nakręcił „Kevina samego w domu”, więc umiał pracować z dziećmi.
+hf09|medium|Kto wyreżyserował „Więźnia Azkabanu”?|Alfonso Cuarón|Chris Columbus|David Yates|Mike Newell|Trójce głównych aktorów kazał napisać wypracowania o ich postaciach. Watson oddała 16 stron, a Grint nic.
+hf10|medium|Kto wyreżyserował „Czarę Ognia”?|Mike Newell|David Yates|Alfonso Cuarón|Guillermo del Toro|Był pierwszym Brytyjczykiem za kamerą serii. Wcześniej nakręcił „Cztery wesela i pogrzeb”.
+hf11|medium|Ile filmów głównej serii wyreżyserował David Yates?|4|2|3|5|Od „Zakonu Feniksa” do końca. Potem nakręcił też trzy części „Fantastycznych zwierząt”.
+hf12|easy|Kto skomponował „Hedwig’s Theme”, główny motyw serii?|John Williams|Hans Zimmer|Howard Shore|Danny Elfman|Melodię gra czelesta, instrument znany z „Dziadka do orzechów”. Williams napisał muzykę do trzech pierwszych filmów.
+hf13|medium|Kto skomponował muzykę do obu części „Insygniów Śmierci”?|Alexandre Desplat|John Williams|Patrick Doyle|Nicholas Hooper|Francuz zdobył później Oscary za „Grand Budapest Hotel” i „Kształt wody”.
+hf14|easy|Kto grał Dumbledore’a w dwóch pierwszych filmach?|Richard Harris|Michael Gambon|Ian McKellen|Christopher Lee|Zgodził się, bo wnuczka zagroziła, że inaczej się do niego nie odezwie. Zmarł w 2002 roku.
+hf15|easy|Kto grał Dumbledore’a od „Więźnia Azkabanu”?|Michael Gambon|Richard Harris|Ian McKellen|Jim Broadbent|McKellen odmówił, bo Harris krytykował go kiedyś jako aktora. Miał już zresztą swojego czarodzieja, Gandalfa.
+hf16|easy|Kto zagrał profesor McGonagall?|Maggie Smith|Judi Dench|Emma Thompson|Julie Walters|Miała już wtedy dwa Oscary. Zdjęcia do „Księcia Półkrwi” kończyła podczas leczenia raka.
+hf17|easy|Kto zagrał Hagrida?|Robbie Coltrane|Brendan Gleeson|Richard Griffiths|Mark Williams|Rowling od początku chciała właśnie jego. W ujęciach z daleka zastępował go wysoki były rugbysta Martin Bayfield.
+hf18|easy|Kto zagrał Bellatriks Lestrange?|Helena Bonham Carter|Helen McCrory|Emma Thompson|Tilda Swinton|Pierwotnie miała ją zagrać Helen McCrory, ale zaszła w ciążę. Później wcieliła się w siostrę Bellatriks, Narcyzę.
+hf19|easy|Kto zagrał Syriusza Blacka?|Gary Oldman|David Thewlis|Timothy Spall|Jason Isaacs|Oldman gra na basie i uczył tego na planie Daniela Radcliffe’a.
+hf20|medium|Kto zagrał Remusa Lupina?|David Thewlis|Gary Oldman|Timothy Spall|Ian Hart|Wcześniej ubiegał się o rolę profesora Quirrella, którą dostał jego znajomy Ian Hart.
+hf21|medium|Kto zagrał Gilderoya Lockharta?|Kenneth Branagh|Hugh Grant|Colin Firth|Rupert Everett|Branagh słynie z ekranizacji Szekspira. Jego była żona, Emma Thompson, dołączyła do serii w następnej części jako profesor Trelawney.
+hf22|medium|Kto zagrał Dolores Umbridge?|Imelda Staunton|Emma Thompson|Miranda Richardson|Olivia Colman|Aktorka grała później królową Elżbietę II w serialu „The Crown”.
+hf23|medium|Kto zagrał profesor Trelawney?|Emma Thompson|Helena Bonham Carter|Imelda Staunton|Miriam Margolyes|Thompson ma dwa Oscary, w tym jeden za scenariusz „Rozważnej i romantycznej”.
+hf24|medium|Kto zagrał Horacego Slughorna?|Jim Broadbent|Michael Gambon|Bill Nighy|Timothy Spall|W 2002 roku Broadbent dostał Oscara za film „Iris”.
+hf25|easy|Który późniejszy gwiazdor „Zmierzchu” zagrał Cedrika Diggory’ego?|Robert Pattinson|Taylor Lautner|Kellan Lutz|Jackson Rathbone|W 2022 roku Pattinson zagrał Batmana. Gary Oldman był w innej serii komisarzem Gordonem.
+hf26|medium|Kto zagrał Barty’ego Croucha juniora?|David Tennant|Matt Smith|Benedict Cumberbatch|James McAvoy|W tym samym 2005 roku Tennant został Doktorem w serialu „Doktor Who”.
+hf27|medium|Kto zagrał Lunę Lovegood?|Evanna Lynch|Bonnie Wright|Katie Leung|Clémence Poésy|Irlandka pokonała na przesłuchaniach około 15 tysięcy dziewcząt. Jako dziecko korespondowała z Rowling.
+hf28|medium|Kto zagrał Ginny Weasley?|Bonnie Wright|Evanna Lynch|Katie Leung|Emma Watson|Do przesłuchania namówił ją brat, któremu przypominała Ginny. Dziś także reżyseruje.
+hf29|medium|Kto zagrał Neville’a Longbottoma?|Matthew Lewis|Devon Murray|Alfred Enoch|Harry Melling|Nosił sztuczne zęby i pogrubiający kostium. Jego przemiana po latach zaskoczyła fanów.
+hf30|medium|Kto zagrał Lucjusza Malfoya?|Jason Isaacs|Ralph Fiennes|Alan Rickman|Rufus Sewell|Długie włosy i różdżka ukryta w lasce były jego własnym pomysłem.
+hf31|medium|Kto zagrał Szalonookiego Moody’ego?|Brendan Gleeson|Robbie Coltrane|Liam Neeson|Ciarán Hinds|Jego syn Domhnall zagrał w ostatnich filmach Billa Weasleya.
+hf32|hard|Kto zagrał zarówno profesora Flitwicka, jak i goblina Gryfka w „Insygniach Śmierci”?|Warwick Davis|Toby Jones|Peter Dinklage|Kenny Baker|Karierę zaczął w wieku 11 lat jako Ewok Wicket w „Powrocie Jedi”.
+hf33|medium|Kto w oryginale podkładał głos Zgredkowi?|Toby Jones|Andy Serkis|Warwick Davis|Simon Pegg|Jones zagrał też doktora Zolę w filmach o Kapitanie Ameryce.
+hf34|medium|Kto zagrał panią Weasley?|Julie Walters|Maggie Smith|Imelda Staunton|Fiona Shaw|Walters grała też nauczycielkę tańca w „Billym Elliocie” i Rosie w „Mamma Mia!”.
+hf35|medium|Kto zagrał sprzedawcę różdżek Ollivandera?|John Hurt|John Cleese|Ian Hart|Derek Jacobi|Hurt zasłynął rolami w „Człowieku słoniu” i „Obcym”, gdzie potwór wyskakuje mu z piersi.
+hf36|medium|Który członek Monty Pythona zagrał Prawie Bezgłowego Nicka?|John Cleese|Eric Idle|Michael Palin|Terry Jones|Wystąpił tylko w dwóch pierwszych filmach.
+hf37|hard|Ile Oscarów zdobyła główna seria o Harrym Potterze?|Żadnego|1|3|7|Filmy miały łącznie dwanaście nominacji. Statuetkę zdobyły dopiero „Fantastyczne zwierzęta”, za kostiumy.
+hf38|medium|Który film serii zarobił w kinach najwięcej?|„Insygnia Śmierci: Część II”|„Kamień Filozoficzny”|„Czara Ognia”|„Książę Półkrwi”|Zebrał na świecie ponad 1,3 miliarda dolarów.
+hf39|hard|Który film serii jest najdłuższy?|„Komnata Tajemnic”|„Zakon Feniksa”|„Czara Ognia”|„Insygnia Śmierci: Część II”|Trwa 161 minut, choć książka jest jedną z najkrótszych. Najkrótszy jest finał: 130 minut.
+hf40|medium|W którym kraju leży wiadukt, po którym jedzie filmowy ekspres do Hogwartu?|W Szkocji|W Walii|W Anglii|W Irlandii|To wiadukt Glenfinnan z około 1900 roku. Latem jeździ po nim prawdziwy pociąg parowy „Jacobite”.
+hf41|hard|Na którym zamku kręcono pierwszą lekcję latania na miotle?|Alnwick|Windsor|Edynburskim|Warwick|Zamek w północnej Anglii zagrał też w serialu „Downton Abbey”. Turyści mogą tam ćwiczyć „latanie”.
+hf42|medium|W którym mieście stoi uczelnia, której jadalnia była wzorem Wielkiej Sali?|W Oksfordzie|W Cambridge|W Londynie|W Durham|To kolegium Christ Church. Wykładał tam Lewis Carroll, autor „Alicji w Krainie Czarów”.
+hf43|medium|Jaki londyński most niszczą śmierciożercy na początku filmu „Książę Półkrwi”?|Millennium Bridge|Tower Bridge|London Bridge|Westminster Bridge|W książce zawala się zmyślony most Brockdale. Prawdziwą kładkę tuż po otwarciu zamknięto, bo się kołysała.
+hf44|medium|Której postaci z książek NIE ma w żadnym filmie głównej serii?|Irytka|Zgredka|Jęczącej Marty|Grubej Damy|Rik Mayall nagrał sceny jako Irytek, ale je wycięto. Dowiedział się o tym dopiero po fakcie.
+hf45|medium|Jakiego koloru są oczy Harry’ego w filmach, choć w książkach są zielone?|Niebieskie|Brązowe|Szare|Czarne|Radcliffe źle znosił zielone soczewki, więc z nich zrezygnowano.
+hf46|medium|Co Harry robi z Czarną Różdżką na końcu ostatniego filmu?|Łamie ją i wyrzuca|Odkłada do grobu Dumbledore’a|Oddaje ją Ronowi|Zatrzymuje ją|W książce najpierw naprawia nią swoją starą różdżkę, a potem chce ją zwrócić do grobu.
+hf47|hard|Do piosenki którego artysty Harry i Hermiona tańczą w namiocie w „Insygniach Śmierci”?|Nicka Cave’a|Davida Bowiego|Leonarda Cohena|Toma Waitsa|To „O Children” zespołu Nick Cave and the Bad Seeds. Tej sceny nie ma w książce.
+hf48|medium|Kto napisał scenariusze do siedmiu z ośmiu filmów?|Steve Kloves|J.K. Rowling|Michael Goldenberg|Richard Curtis|Jedyny wyjątek to „Zakon Feniksa”, napisany przez Michaela Goldenberga.
+hf49|medium|Kto zagrał Newta Skamandera w „Fantastycznych zwierzętach”?|Eddie Redmayne|Jude Law|Ezra Miller|Tom Hiddleston|Jako student Redmayne bez powodzenia ubiegał się o rolę Toma Riddle’a.
+hf50|medium|Kto zagrał młodego Dumbledore’a w „Fantastycznych zwierzętach”?|Jude Law|Colin Farrell|Ewan McGregor|Mads Mikkelsen|Law był wcześniej doktorem Watsonem u boku Roberta Downeya juniora.
+hf51|hard|Kto zastąpił Johnny’ego Deppa w roli Grindelwalda?|Mads Mikkelsen|Colin Farrell|Jude Law|Christoph Waltz|W pierwszej części postać w przebraniu grał jeszcze Colin Farrell, więc aktorów było trzech.
+hf52|medium|W jakim mieście toczy się akcja pierwszej części „Fantastycznych zwierząt”?|W Nowym Jorku|W Londynie|W Paryżu|W Berlinie|Jest rok 1926. Scenariusz był filmowym debiutem J.K. Rowling.
+hf53|medium|Kto zagrał Petera Pettigrew?|Timothy Spall|David Bradley|Toby Jones|Mark Williams|Spall zdobył później nagrodę w Cannes za rolę malarza Williama Turnera.
+hf54|hard|Kto zagrał Jęczącą Martę, mając ponad 35 lat?|Shirley Henderson|Kelly Macdonald|Sophie Thompson|Emma Chambers|Duch ma wyglądać na 14 lat. Szkotka grała też przyjaciółkę Bridget Jones.
+hf55|medium|Które zwierzę „grało” Hedwigę?|Kilka samców sowy śnieżnej|Jedna oswojona samica|Mechaniczna sowa|Biały jastrząb|Samce są bielsze i lżejsze od samic, więc lepiej nadawały się na planie.
+hf56|medium|Jakiej marki jest latający samochód Weasleyów?|Ford|Mini|Vauxhall|Morris|To Ford Anglia. Takim turkusowym autem jeździł przyjaciel Rowling ze szkoły i zabierał ją na przejażdżki.
+hf57|medium|Jaki tytuł miał pierwszy film w USA zamiast „Philosopher’s Stone”?|„Sorcerer’s Stone”|„Wizard’s Stone”|„Magic Stone”|„School of Magic”|Amerykański wydawca uznał, że słowo „filozof” zniechęci dzieci. Sceny z nazwą kamienia kręcono w dwóch wersjach.

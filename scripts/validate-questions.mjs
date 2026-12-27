@@ -9,7 +9,7 @@ for (const q of qs) {
   if (texts.has(q.q)) bad('powtórzone pytanie');
   ids.add(q.id); texts.add(q.q);
   counts[q.cat] = (counts[q.cat] ?? 0) + 1;
-  if (!(q.cat >= 9 && q.cat <= 32)) bad('nieznana kategoria');
+  if (!(q.cat >= 9 && q.cat <= 34)) bad('nieznana kategoria');
   const all = [q.ok, ...q.bad];
   if (all.length !== (q.type === 'boolean' ? 2 : 4)) bad('zła liczba odpowiedzi');
   if (all.some((o) => !o?.trim())) bad('pusta odpowiedź');
@@ -18,7 +18,7 @@ for (const q of qs) {
   if (/&[a-z]+;|&#\d+;|\uFFFD/i.test([q.q, q.why, ...all].join(' '))) bad('kod HTML');
   if (!/[?.!”]$/.test(q.q)) bad('brak znaku na końcu');
 }
-for (let c = 9; c <= 32; c++) if ((counts[c] ?? 0) < 10) errors.push(`kategoria ${c}: tylko ${counts[c] ?? 0} pytań`);
+for (let c = 9; c <= 34; c++) if ((counts[c] ?? 0) < 10) errors.push(`kategoria ${c}: tylko ${counts[c] ?? 0} pytań`);
 console.log(`Pytań: ${qs.length}`, counts);
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }
 console.log('Baza poprawna.');

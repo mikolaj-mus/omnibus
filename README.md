@@ -8,6 +8,8 @@ Quiz wiedzy ogólnej po polsku. Graj solo albo ze znajomymi (2–8 osób).
 2. Wyceniasz pytanie od 1 do 10 punktów. Każdej wartości użyjesz tylko raz.
 3. Dobra odpowiedź daje postawione punkty, zła daje zero. Maksimum to 55.
 
+Kategorie wybierasz na stronie startowej, przed grą solo albo w pokoju. Bez wyboru gra losuje ze wszystkich pytań, a z wyborem tylko z zaznaczonych kategorii.
+
 Po każdej odpowiedzi zobaczysz krótkie wyjaśnienie lub ciekawostkę. Na każdy ruch jest 20 sekund. W grze solo limit można wyłączyć. Gdy nie zdążysz postawić, gra użyje najniższej wolnej wartości.
 
 Klawiatura: `1`–`9` i `0` (dziesięć) wybierają stawkę, `A`–`D` lub `1`–`4` odpowiedź.
@@ -42,7 +44,7 @@ npm run build    # gotowa gra w dist/index.html
 
 ## Pytania
 
-Tłumaczenia są w `translations/`, a wyjaśnienia pokazywane po odpowiedzi w `explanations/`, po jednym w wierszu. Po zmianach:
+Tłumaczenia są w `translations/`, a wyjaśnienia pokazywane po odpowiedzi w `explanations/`, po jednym w wierszu. Pytania spoza Open Trivia Database (większość kategorii o Harrym Potterze) są w `own/`. Po zmianach:
 
 ```sh
 npm run questions:build
@@ -53,4 +55,4 @@ npm run questions:check
 
 ## Licencja pytań
 
-Pytania pochodzą z [Open Trivia Database](https://opentdb.com). Zostały wybrane, przetłumaczone na polski, a część odpowiedzi zmieniono. Pliki w `data-source/`, `translations/`, `explanations/` i `src/data/` są dostępne na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl).
+Pytania pochodzą z [Open Trivia Database](https://opentdb.com). Zostały wybrane, przetłumaczone na polski, a część odpowiedzi zmieniono. Pytania z `own/` napisano na potrzeby tej gry. Pliki w `data-source/`, `translations/`, `explanations/`, `own/` i `src/data/` są dostępne na licencji [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl).
