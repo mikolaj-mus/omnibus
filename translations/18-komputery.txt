@@ -1,0 +1,44 @@
+f761f0|Ada Lovelace jest często uważana za pierwszą programistkę.|T
+6ebbed|Co nazywa się „mózgiem” komputera?|Procesor|Płytę główną|Kartę graficzną|Klawiaturę
+6f7fbe|Ile różnych wartości może przyjąć jeden bajt?|=
+b38caf|Ile bitów ma zwykle bajt?|Osiem|Sześć|Dwanaście|Piętnaście
+433406|Domeną którego kraju jest .at?|Austrii|Argentyny|Australii|Angoli
+17b00c|Który z tych programów NIE jest edytorem grafiki rastrowej?|=
+802519|Jaką teoretyczną prędkość osiąga USB 3.1 Gen 2?|=
+5ccbee|Jaki rodzaj pamięci stosuje się w pamięci podręcznej procesora?|=
+0d3377|Python powstał na bazie zmodyfikowanego JavaScriptu.|F
+2593e3|Nazwa języka Python pochodzi od grupy komików Monty Python.|T
+f8dd1d|W jakim języku pisze się skrypty w silniku Unity?|=
+940d06|Które polecenie SQL służy do pobierania danych z bazy?|=
+fcbbc2|Jaki język programowania pokazała w 1995 roku firma Sun Microsystems?|Java|Python|Pascal|C++
+31614a|Linus Torvalds stworzył zarówno Linuksa, jak i Gita.|T
+099f9e|Jakim językiem jest HTML?|Znaczników|Makr|Programowania|Skryptowym
+ab8a1f|Ile znaków mógł mieć początkowo wpis na Twitterze?|=
+638169|Jak nazywa się siódma warstwa modelu OSI?|Aplikacji|Sesji|Sieci|Prezentacji
+ec018b|Która wersja Androida powstała jako pierwsza z myślą o tabletach?|Honeycomb|Eclair|Froyo|Marshmallow
+2406fe|Ile mniej więcej powstało komputerów Apple I?|=
+a05354|W jakim języku programowania powstał GitHub?|=
+0b6cb3|Który język programowania dzieli nazwę z indonezyjską wyspą?|Java|Python|C|Pascal
+651499|Komputery Raspberry Pi powstały w Stanach Zjednoczonych.|F
+560bff|Co w systemie Windows standardowo robi klawisz Prt Sc?|Kopiuje obraz ekranu do schowka|Nic|Drukuje ekran na papierze|Zamyka wszystkie okna
+04764f|JavaScript wywodzi się z późniejszej wersji Javy.|F
+05f1b7|Jak nazywa się zapis, w którym używa się tylko zer i jedynek?|Binarny|Szesnastkowy|Ósemkowy|Dziesiętny
+ed67b4|Ile bitów ma półbajt (nibble)?|=
+287549|Pierwszy IBM PC trafił do sprzedaży w 1981 roku.|T
+3e54b5|Jaką kocią nazwę nosiła pierwsza wersja Mac OS X (10.0) z 2001 roku?|=
+cc3670|Ile bajtów ma kibibajt?|=
+3c6ba0|Gdzie w komputerze znajduje się układ BIOS?|Na płycie głównej|Na dysku twardym|W procesorze|Na karcie graficznej
+878e98|Jaki jest domyślny port protokołu HTTP?|=
+f56ec2|Logo Snapchata przedstawia dzwonek.|F
+4ed1d4|Jak nazywa się metalowy element między procesorem a wentylatorem?|Radiator|Zasilacz|Rezonator|Stabilizator
+589029|W jakim stanie założono firmę Microsoft?|W Nowym Meksyku|W Waszyngtonie|W Kolorado|W Arizonie
+0b3809|Który niestandardowy znacznik HTML służył kiedyś do przewijania tekstu po ekranie?|<marquee>|<scroll>|<move>|<slide>
+7affa8|Jak nazywa się domyślna tapeta systemu Windows XP z zielonym wzgórzem?|Bliss (Idylla)|Azul|Red Moon Desert|Tulips
+8609df|Jakie kolory tworzą model CMYK?|Cyjan, magenta, żółty i czarny|Kremowy, bordowy, żółty i czarny|Cyjan, magenta, żółty i khaki|Kremowy, bordowy, żółty i khaki
+a6b8b2|Ile miejsca na pocztę oferował Gmail na początku działania?|1 GB|512 MB|5 GB|Bez limitu
+ccb0fb|Jaką firmę założyli 1 kwietnia 1976 roku Steve Jobs, Steve Wozniak i Ronald Wayne?|=
+8a8a6a|System Windows ME ukazał się w 2000 roku.|T
+61abf0|Redis to relacyjna baza danych.|F
+78cf68|Ostatnim systemem opartym na jądrze Windows 9x był Windows 98.|F
+df8351|Karta GTX 1080 nazywa się tak, bo obsługuje tylko rozdzielczość 1920×1080.|F
+b19d8b|Standard HTML5 ogłoszono w 2014 roku.|T

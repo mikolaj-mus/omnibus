@@ -1,0 +1,19 @@
+a9fc96|Która z tych gier planszowych jest najstarsza?|Senet|Szachy|Warcaby|Go
+e36ee1|Kto był pierwszym oficjalnym mistrzem świata w szachach?|=
+fcf988|Jakiego koloru many NIE ma w „Magic: The Gathering”?|Żółtego|Białego|Zielonego|Niebieskiego
+1bf8f2|Ile w sumie oczek ma zwykła sześcienna kostka do gry?|=
+cab8ff|Ile pól ma standardowa plansza Monopoly?|=
+e82c88|Której postaci NIE ma w grze „Cluedo”?|Pana Indygo|Pułkownika Musztardy|Wielebnego Greena|Panny Scarlet
+6f6437|Która gra planszowa trafiła na rynek 6 lutego 1935 roku?|Monopoly|Ryzyko|Cluedo|Candy Land
+13b9f1|Ile bierek stoi na szachownicy na początku partii?|=
+f7724b|Maskotka Monopoly nosi monokl.|F
+65c64e|Jaka suma oczek w „Catanie” uruchamia złodzieja?|=
+1be54c|Najlepsi szachiści bez trudu pokonują najlepsze komputery.|F
+583ddc|Na początku partii szachów król stoi na polu swojego koloru.|F
+c6e0d0|W 1989 roku wydano grę planszową Donalda Trumpa.|T
+4bd88f|Iloma kośćmi gra się w Yahtzee, zbliżone do gry w kości?|Pięcioma|Czterema|Sześcioma|Ośmioma
+1c44bf|Której klasy NIE ma w podręczniku gracza do „Dungeons & Dragons” 5e?|Inżyniera|Wojownika|Paladyna|Barda
+da22e4|Jaki jest najwyższy poziom postaci w „Dungeons & Dragons” 5e?|=
+ac69cd|Jakie pole leży na planszy Monopoly po przekątnej od „Startu”?|Darmowy parking|Idź do więzienia|Więzienie|Elektrownia
+4fda40|Kto zaprojektował grę planszową „Ra”?|Reiner Knizia|Bruno Cathala|Uwe Rosenberg|Klaus Teuber
+3ec460|W którym roku pojawiła się gra „Twister”?|1966|1956|1976|1986

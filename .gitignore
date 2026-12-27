@@ -1,0 +1,26 @@
+# Zależności
+node_modules/
+
+# Wynik budowania i pliki tymczasowe
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+*.zip
+
+# Dzienniki
+*.log
+
+# Ustawienia lokalne i sekrety
+.env
+.env.*
+!.env.example
+*.local
+.claude/settings.local.json
+
+# System i edytory
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp

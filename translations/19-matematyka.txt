@@ -1,0 +1,33 @@
+e0127e|Ile kwadratowych ścian ma sześcian?|=
+87fe12|Ile wynosi pochodna funkcji sin(x)?|=
+c11831|Ile boków ma pięciokąt?|=
+8f3dcc|Jaką liczbę oznacza rzymskie XL?|=
+ed64ea|Każdy kąt trójkąta równobocznego ma 60°.|T
+d72312|Ile wynosi pierwiastek kwadratowy z 49?|=
+5625af|Jak nazywa się wielokąt o ośmiu bokach?|Ośmiokąt|Sześciokąt|Dziewięciokąt|Siedmiokąt
+97915a|Kto udowodnił wielkie twierdzenie Fermata?|=
+c3fd75|Ile stopni ma pełny kąt?|=
+cc74e3|Jaki kąt jest większy od 90°, ale mniejszy od 180°?|Rozwarty|Ostry|Prosty|Półpełny
+984293|Jaką funkcją jest x² + 2x + 1?|Kwadratową|Wymierną|Liniową|Wykładniczą
+650be6|Trójkąt różnoboczny ma dwa boki tej samej długości.|F
+387009|Jakim symbolem oznacza się jednostkę urojoną?|=
+16cb72|Co następuje po cyfrze 9 w systemie szesnastkowym?|A|B|0|F
+b35445|Ile stron ma wstęga Möbiusa?|=
+552bec|Który matematyk zginął od ran po pojedynku w wieku 20 lat?|Galois|Abel|Euler|Gauss
+030dc1|Ile co najmniej boków ma wielokąt?|=
+a32f68|Który matematyk odmówił przyjęcia Medalu Fieldsa?|=
+4c18d6|Zbiór liczb algebraicznych jest przeliczalny.|T
+4863ad|Zero silnia równa się zero.|F
+0925bf|Suma dwóch liczb nieparzystych jest nieparzysta.|F
+d7d1ef|Jaki kształt ma wykres funkcji sin(x)?|Fali|Paraboli|Linii prostej|Zygzaka
+76bd4d|Kwadratury koła można dokonać za pomocą cyrkla i linijki.|F
+d93e2d|Jaką grecką literą oznacza się złoty podział?|=
+77f53a|Z ilu ksiąg składają się „Elementy” Euklidesa?|=
+fac2d3|Według twierdzenia Pitagorasa kwadrat przeciwprostokątnej równa się iloczynowi kwadratów przyprostokątnych.|F
+5efec1|Jaką grecką literą oznacza się sumowanie?|Sigmą|Deltą|Alfą|Omegą
+bff51d|Która z tych kostek do gry NIE jest bryłą platońską?|Dziesięciościenna|Dwunastościenna|Dwudziestościenna|Ośmiościenna
+2e80d8|Jak zaczyna się rozwinięcie liczby π?|3,14159|3,14169|3,12423|3,25812
+e42460|Który z problemów milenijnych rozwiązano jako pierwszy?|Hipotezę Poincarégo|Problem P kontra NP|Hipotezę Riemanna|Hipotezę Hodge’a
+8f9bc2|Jak miał na imię matematyk Euler?|Leonhard|Lionel|Andreas|Johann
+61b594|Kto niezależnie od siebie opracował rachunek różniczkowy?|Newton i Leibniz|Platon i Arystoteles|Euler i Gauss|Pascal i Fermat
+0728ce|Jak zapisać szesnastkowo liczbę 31?|=

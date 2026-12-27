@@ -1,0 +1,44 @@
+f761f0|Lovelace, córka lorda Byrona, opisała w 1843 roku algorytm dla maszyny Charlesa Babbage’a. Maszyny nigdy nie ukończono.
+6ebbed|Procesor wykonuje miliardy prostych działań na sekundę. Mieści miliardy tranzystorów na płytce wielkości paznokcia.
+6f7fbe|Osiem bitów daje 2 do potęgi 8, czyli 256 kombinacji, na przykład liczby od 0 do 255.
+b38caf|Dawniej bajty miewały inną długość. Ośmiobitowy upowszechnił komputer IBM System/360 z lat 60.
+433406|Skrót pochodzi od „Austria”. Australia ma .au, Argentyna .ar, a Angola .ao.
+17b00c|Inkscape tworzy grafikę wektorową, opisaną wzorami, a nie pikselami. Można ją powiększać bez utraty jakości.
+802519|To dwa razy szybciej niż Gen 1. Nazwy tych standardów zmieniano tak często, że gubią się w nich nawet sprzedawcy.
+5ccbee|SRAM jest szybsza i droższa niż DRAM, używana jako zwykły RAM. Nie wymaga ciągłego odświeżania.
+0d3377|Python jest starszy: pojawił się w 1991 roku, a JavaScript w 1995. Stworzył go Holender Guido van Rossum.
+2593e3|Van Rossum czytał wtedy scenariusze „Latającego cyrku Monty Pythona”. W dokumentacji do dziś pełno żartów o mielonce.
+f8dd1d|C# stworzył Microsoft. Unity wspierało kiedyś także własną odmianę JavaScriptu, ale z niej zrezygnowano.
+940d06|SQL powstał w IBM w latach 70. Przykład: SELECT imie FROM klienci pobiera imiona z tabeli klientów.
+fcbbc2|Język miał się początkowo nazywać Oak, czyli dąb. Obecną nazwę wzięto od gatunku kawy.
+31614a|Linux powstał w 1991 roku, a Git w 2005, po sporze o używany wcześniej program. Pierwsza wersja Gita zajęła kilka dni.
+099f9e|HTML opisuje strukturę strony znacznikami, ale nie wykonuje obliczeń. Stworzył go Tim Berners-Lee w CERN.
+ab8a1f|Limit wynikał z długości SMS-a: 160 znaków minus 20 na nazwę użytkownika. W 2017 roku podniesiono go do 280.
+638169|To warstwa najbliższa użytkownikowi, w której działają na przykład HTTP i poczta. Najniższa, fizyczna, to kable i sygnały.
+ec018b|Honeycomb (3.0) ukazał się w 2011 roku. Wersje nazywano kolejno od słodyczy, w porządku alfabetycznym.
+2406fe|Komputery składał ręcznie Steve Wozniak i sprzedawano je po 666,66 dolara. Dziś kosztują na aukcjach setki tysięcy.
+a05354|GitHub ruszył w 2008 roku w technologii Ruby on Rails. Dziesięć lat później kupił go Microsoft.
+0b6cb3|Z wyspy Jawa pochodziła popularna kawa, a od niej nazwa języka. Dlatego w logo widać parującą filiżankę.
+651499|Raspberry Pi pochodzi z Wielkiej Brytanii. Miało zachęcić dzieci do nauki programowania.
+560bff|Nazwa „Print Screen” jest pamiątką po systemie DOS, gdzie klawisz naprawdę drukował ekran na papierze.
+04764f|Mimo nazwy to osobne języki. JavaScript powstał w Netscape w dziesięć dni, a nazwę nadano mu dla rozgłosu.
+05f1b7|Dwa stany łatwo oddać prądem: jest albo go nie ma. System dwójkowy opisał już w XVII wieku Leibniz.
+ed67b4|Nazwa to żart: „byte” brzmi jak „bite” (kęs), a „nibble” to skubnięcie. Pół bajta to jedna cyfra szesnastkowa.
+287549|Komputer pokazano 12 sierpnia 1981 roku. Kosztował od 1565 dolarów, a system dostarczył Microsoft.
+3e54b5|Potem były Puma, Jaguar, Panther, Tiger i Leopard. W 2013 roku Apple przeszło na nazwy kalifornijskich miejsc.
+cc3670|Kibibajt to 1024 bajty, a kilobajt według SI równo 1000. Dlatego dysk w komputerze wydaje się mniejszy niż na pudełku.
+3c6ba0|BIOS uruchamia komputer i sprawdza sprzęt, zanim załaduje się system. Dziś zastępuje go UEFI.
+878e98|Szyfrowany HTTPS używa portu 443, DNS portu 53, a Telnet 23.
+f56ec2|W logo jest duszek zwany Ghostface Chillah. Nawiązuje do znikających wiadomości.
+4ed1d4|Radiator ma dużo żeberek, by oddawać ciepło do powietrza. Styk z procesorem poprawia pasta termoprzewodząca.
+589029|Gates i Allen założyli firmę w 1975 roku w Albuquerque, bo działał tam producent komputera Altair. Pod Seattle przenieśli się później.
+0b3809|Znacznik pojawił się w Internet Explorerze. Dziś jest przestarzały i kojarzy się ze stronami z lat 90.
+7affa8|To prawdziwe zdjęcie z Kalifornii, zrobione w 1996 roku przez Charlesa O’Reara. Na wzgórzu później posadzono winorośl.
+8609df|Tych farb używają drukarki. Litera K oznacza „key”, czyli płytę kluczową, w praktyce czarną.
+a6b8b2|Konkurencja dawała wtedy kilka megabajtów. Gmail ruszył 1 kwietnia 2004 roku, więc wielu uznało go za żart.
+ccb0fb|Wayne po 12 dniach sprzedał swoje 10% udziałów za 800 dolarów. Dziś byłyby warte setki miliardów.
+8a8a6a|Windows ME zapamiętano jako system bardzo niestabilny. Już rok później zastąpił go Windows XP.
+61abf0|Redis przechowuje pary klucz-wartość, głównie w pamięci RAM. Dzięki temu jest bardzo szybki.
+78cf68|Ostatni był Windows ME z 2000 roku. Windows XP oparto już na jądrze Windows NT.
+df8351|Liczba to tylko oznaczenie modelu z dziesiątej serii. Karta obsługuje obraz 4K, a nawet wyższe rozdzielczości.
+b19d8b|HTML5 pozwolił odtwarzać wideo bez wtyczki Flash. Prace nad nim trwały około dziesięciu lat.

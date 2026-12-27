@@ -1,0 +1,33 @@
+e0127e|Sześcian ma też 12 krawędzi i 8 wierzchołków. Dla każdej wypukłej bryły ściany plus wierzchołki minus krawędzie dają 2.
+87fe12|Pochodna mówi, jak szybko zmienia się funkcja. Po czterech pochodnych sinusa wracamy do sinusa.
+c11831|Od greckiego „pente” (pięć) pochodzi też nazwa Pentagon, budynku w kształcie pięciokąta foremnego.
+8f3dcc|X przed L oznacza odejmowanie: 50 minus 10. Z kolei LX to 60, a XC to 90.
+ed64ea|Kąty każdego trójkąta na płaszczyźnie dają razem 180°, a tutaj są równe, więc każdy ma jedną trzecią.
+d72312|7 razy 7 to 49. Pierwiastek pyta, jaką liczbę trzeba pomnożyć przez samą siebie.
+5625af|Greckie „okto” to osiem, stąd też oktawa i ośmiornica (octopus). Ośmiokątny jest znak „Stop”.
+97915a|Wiles ogłosił dowód w 1993 roku i musiał jeszcze naprawić błąd. Problem czekał ponad 350 lat, bo Fermat zapisał, że dowód nie zmieści się na marginesie.
+c3fd75|Podział na 360 zawdzięczamy Babilończykom, którzy liczyli w systemie sześćdziesiątkowym. 360 ma wiele dzielników.
+cc74e3|Kąt mniejszy niż 90° jest ostry, równy 90° prosty, a 180° półpełny.
+984293|Najwyższa potęga to 2. Ten wzór to także kwadrat sumy, czyli (x + 1)², a wykres jest parabolą.
+650be6|Trójkąt różnoboczny ma wszystkie boki różne. Z dwoma równymi bokami jest równoramienny.
+387009|Liczba i podniesiona do kwadratu daje minus 1. Nazwę „urojone” wymyślił Kartezjusz jako drwinę, a dziś używa się ich w elektronice.
+16cb72|System szesnastkowy ma 16 cyfr: od 0 do 9 i od A do F. A oznacza dziesięć, a F piętnaście.
+b35445|Wystarczy skręcić pasek papieru i skleić końce. Rysując linię środkiem, wrócisz do początku po obu „stronach”.
+552bec|Évariste Galois w noc przed pojedynkiem w 1832 roku spisywał swoje odkrycia. Stały się podstawą ważnej części algebry.
+030dc1|Dwa odcinki nie zamkną figury na płaszczyźnie. Dlatego najprostszym wielokątem jest trójkąt.
+a32f68|Perelman odmówił w 2006 roku, a potem nie przyjął też miliona dolarów. Mówił, że nie interesują go pieniądze ani sława.
+4c18d6|Można je ustawić w kolejce, choć jest ich nieskończenie wiele. Wszystkich liczb rzeczywistych już się tak ustawić nie da.
+4863ad|0! równa się 1, bo pusty zbiór można ułożyć na dokładnie jeden sposób.
+0925bf|Na przykład 3 + 5 = 8. Od każdej liczby nieparzystej zostaje „jedynka”, a dwie jedynki tworzą parę.
+d7d1ef|Sinusoida opisuje dźwięk, fale na wodzie i prąd w gniazdku. Powtarza się co 360°, czyli 2π.
+76bd4d|Dowiódł tego w 1882 roku Ferdinand Lindemann, pokazując, że π jest liczbą przestępną. „Kwadratura koła” to dziś synonim rzeczy niemożliwej.
+d93e2d|Złoty podział to około 1,618. Litera φ ma upamiętniać Fidiasza, budowniczego Partenonu.
+77f53a|Dzieło z około 300 roku p.n.e. było podręcznikiem geometrii przez ponad dwa tysiące lat.
+fac2d3|Chodzi o sumę, a nie iloczyn: a² + b² = c². Zależność znali Babilończycy na długo przed Pitagorasem.
+5efec1|Duża sigma to grecki odpowiednik litery S, jak „suma”. Zapis wprowadził Leonhard Euler.
+bff51d|Istnieje tylko pięć brył platońskich: o 4, 6, 8, 12 i 20 ścianach. Mają jednakowe, foremne ściany.
+2e80d8|Dzień Liczby Pi obchodzi się 14 marca, czyli 3.14 w zapisie amerykańskim. To także urodziny Einsteina.
+e42460|Za każdy z siedmiu problemów wyznaczono milion dolarów. Hipotezę Poincarégo udowodnił Grigorij Perelman.
+8f9bc2|Euler był Szwajcarem i jednym z najpłodniejszych matematyków. Tworzył nawet po utracie wzroku.
+61b594|Newton był pierwszy, ale Leibniz pierwszy ogłosił wyniki. Zażarty spór o autorstwo podzielił uczonych na dziesięciolecia.
+0728ce|31 to 1 razy 16 plus 15, a piętnaście zapisuje się jako F. Stąd 1F.

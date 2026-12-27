@@ -1,0 +1,102 @@
+05a3f6|Stal to stop żelaza z węglem.|T
+d04a6a|Albert Einstein dostał Nagrodę Nobla za teorię względności.|F
+918205|Ile protonów ma atom tlenu?|Osiem|Cztery|Dwa|Sześć
+c43d4e|Czym jest hipernatremia?|Podwyższonym stężeniem sodu we krwi|Obniżonym stężeniem potasu we krwi|Podwyższonym stężeniem glukozy we krwi|Obniżonym stężeniem żelaza we krwi
+974250|Pozyton jest antycząstką czego?|Elektronu|Neutronu|Protonu|Fotonu
+345191|Frederick Banting i John Macleod dostali Nagrodę Nobla za wkład w mechanikę kwantową.|F
+e86cac|Psychologia to nauka o zachowaniu i umyśle.|T
+fd111a|Ile mniej więcej trwa rok na Uranie?|84 lata ziemskie|47 lat ziemskich|62 lata ziemskie|109 lat ziemskich
+e4e4ec|Woda zawsze wrze w temperaturze 100°C, niezależnie od miejsca.|F
+ad6919|Jaki pierwiastek odpowiada za czerwony kolor ludzkiej krwi?|Żelazo|Miedź|Iryd|Kobalt
+43d073|Czego dotyczy kulrofobia?|Klaunów|Cmentarzy|Igieł|Tuneli
+d831df|Z jakiego pierwiastka pod wpływem wysokiej temperatury i ciśnienia powstają diamenty?|Z węgla|Z azotu|Z tlenu|Z wodoru
+1f6c3d|Jakie zwierzęta jako pierwsze poleciały w kosmos?|Muszki owocowe|Małpy|Psy|Myszy
+45a208|Której części ciała dotyczy rynoplastyka?|Nosa|Uszu|Podbródka|Szyi
+6e36c4|Ile znanych księżyców ma Pluton?|Pięć|Dwa|Trzy|Jeden
+4dd114|Ile kości ma typowy dorosły człowiek?|=
+644457|Ziemia i Księżyc mają zbliżoną masę.|F
+4d56bf|Ile mniej więcej lat ma Ziemia?|4,5 miliarda|3,5 miliarda|2,5 miliarda|5,5 miliarda
+9cd748|Co znajduje się w centrum naszej galaktyki?|Czarna dziura|Tunel czasoprzestrzenny|Supernowa|Kwazar
+19d687|Jak nazywa się błąd poznawczy, przez który osoby o niskich umiejętnościach przeceniają swoje zdolności?|Efekt Dunninga-Krugera|Efekt Myers-Briggs|Efekt Müllera-Lyera|Efekt Freuda-Halla
+f72f8a|Jaki symbol chemiczny ma rtęć?|=
+f4f777|Co najbardziej kojarzy się z Sigmundem Freudem?|Psychoanaliza|Terapia poznawczo-behawioralna|Teoria grawitacji|Terapia dialektyczno-behawioralna
+2eec8a|Jaka jest jednostka natężenia prądu w układzie SI?|Amper|Wolt|Om|Wat
+0d066e|Kto sformułował prawo powszechnego ciążenia?|Isaac Newton|Galileusz|Karol Darwin|Albert Einstein
+138e66|Ile jest zasad termodynamiki, licząc z zerową?|Cztery|Trzy|Dwie|Pięć
+5c46f7|Ile planet jest w Układzie Słonecznym?|=
+c326a3|Atom zawiera jądro.|T
+b215e6|Ile mniej więcej minut światło leci ze Słońca na Ziemię?|8|6|2|12
+826ff8|Jaką temperaturę osiąga jądro Słońca?|Około 15 milionów °C|Około 520 tysięcy °C|Około 4,4 miliarda °C|Zero bezwzględne
+efc784|Pod jaką nazwą lepiej znany jest kwas izobutylofenylopropionowy?|Ibuprofen|Morfina|Ketamina|Aspiryna
+61a72e|Co wywołuje dźwięk bicia serca?|Zamykanie się zastawek|Skurcz jam serca|Wypływ krwi z serca|Rozkurcz jam serca
+fde078|Jaki zespół genetyczny wynika z dodatkowego chromosomu Y (XYY)?|Zespół Jacobsa|Zespół Klinefeltera|Zespół Turnera|Zespół Downa
+31b440|Jaki symbol chemiczny ma hel?|=
+833fa3|Jaką część powierzchni Ziemi pokrywa w przybliżeniu woda?|=
+758a65|Ile stopni Fahrenheita to 100 stopni Celsjusza?|=
+91d7a5|Sól kuchenna składa się w 100% z sodu.|F
+853df8|Jak potocznie nazywa się miopię?|Krótkowzroczność|Dalekowzroczność|Podwójne widzenie|Zmętnienie wzroku
+0b0241|Ziemia jest idealną kulą.|F
+0c9ddb|Który wzór przedstawia prawo Ohma?|U = I · R|I = U · R|R = U · I|U = I / R
+faad97|Co jest przykładem warunkowania klasycznego?|Doświadczenia Pawłowa z psami|Skrzynka Skinnera|Kot Schrödingera|Doświadczenia Harlowa z małpami
+b1328d|Ile kopii każdego genu mają zwykle ludzkie komórki?|=
+e92edd|Z czego zbudowane są ludzkie paznokcie?|Z keratyny|Z kości|Z chityny|Z wapnia
+0e34a9|Jaka jest liczba atomowa uranu?|=
+c57529|Pierwszą szczepionkę przeciw wściekliźnie opracowali w 1885 roku Louis Pasteur i Émile Roux.|T
+645b5a|Na jakiej pustyni naturalnie rosną kaktusy saguaro?|Sonora|Gobi|Atakama|Pustynia Arabska
+3bffc3|Gwiazda Polarna jest najjaśniejszą gwiazdą nocnego nieba półkuli północnej.|F
+9e2b8b|Jaki jest wzór sumaryczny glukozy?|C₆H₁₂O₆|C₂H₄O₂|K⁺|CH₄
+f588b5|Ile serc ma ośmiornica?|Trzy|Jedno|Dwa|Cztery
+10e8df|W czym mierzy się pojemność elektryczną?|W faradach|W gausach|W henrach|W watach
+22d315|Co najbardziej odróżnia komórkę eukariotyczną od prokariotycznej?|Obecność jądra komórkowego|Wielkość|Obecność błony komórkowej|Sposób rozmnażania
+6a622c|Który minerał ma najniższą twardość w skali Mohsa?|Talk|Kwarc|Diament|Gips
+804bef|Jaka jest łacińska nazwa lisa rudego?|Vulpes vulpes|Vulpes redus|Canis rufus|Vulpes vulpie
+1e0a01|Dodatkowa kopia którego chromosomu powoduje zespół Downa?|=
+8c28c2|Marsa okrążają dwa księżyce.|T
+f03fab|Przeciętny człowiek wytrzyma dwa tygodnie bez wody.|F
+295004|Który z tych statków kosmicznych nigdy nie dotknął Księżyca?|=
+848b15|Jaka jest podstawowa jednostka czasu w układzie SI?|Sekunda|Minuta|Godzina|Doba
+32643a|Jaki staw tworzą kość ramienna, promieniowa i łokciowa?|Łokciowy|Kolanowy|Barkowy|Skokowy
+befd2e|Jaka jest najgorętsza planeta Układu Słonecznego?|Wenus|Mars|Merkury|Jowisz
+9e194e|Ile rodzajów kwarków wyróżnia model standardowy?|=
+76a55e|Jakie zwierzę występuje w słynnym eksperymencie myślowym Schrödingera?|Kot|Pies|Nietoperz|Motyl
+827792|Celiakia to choroba serca, przez którą nie można jeść mięsa.|F
+2375f7|Jaki pierwiastek otwiera układ okresowy?|Wodór|Hel|Tlen|Lit
+affba3|Jaki jest wzór chemiczny amoniaku?|NH₃|CO₂|NO₃|CH₄
+fc00b3|Z którego izotopu składa się głównie naturalny uran?|=
+dc86e8|Ile wynosi prędkość światła w próżni?|299 792 458 m/s|50 461 m/s|308 215 043 m/s|751 665 014 m/s
+2e428c|Którą część ciała atakuje jaskra?|Oczy|Gardło|Żołądek|Krew
+853b22|Jak medycznie nazywa się niski poziom cukru we krwi?|Hipoglikemia|Hipotyreoza|Hipotermia|Hipoksja
+7ea214|Co nadaje liściom zieloną barwę?|Chlorofil|Załamanie światła|Karoten|Promieniowanie UV
+8810fc|Jakiego pierwiastka jest we wszechświecie najwięcej?|Wodoru|Helu|Litu|Tlenu
+b2f8be|Największym księżycem której planety jest Ganimedes?|Jowisza|Urana|Neptuna|Marsa
+5babe2|Jaka substancja w tytoniu głównie odpowiada za uzależnienie?|Nikotyna|Katynon|Efedryna|Glaucyna
+52f16a|Jak nazywa się cienka zewnętrzna warstwa Ziemi?|Skorupa|Egzosfera|Płaszcz|Jądro zewnętrzne
+67a0b0|Jakie skały powstają pod wpływem wysokiej temperatury i ciśnienia?|Metamorficzne|Osadowe|Magmowe|Okruchowe
+1fc71f|Jaka jest największa planeta Układu Słonecznego?|Jowisz|Saturn|Ziemia|Mars
+6c0d97|Jak nazywa się najniższa warstwa atmosfery?|Troposfera|Stratosfera|Mezosfera|Termosfera
+39397a|W czym mierzy się dawkę pochłoniętą promieniowania?|W grejach|W watach|W decybelach|W kelwinach
+f55eb5|Jednostka astronomiczna to odległość między Ziemią a Księżycem.|F
+d52b0f|Czym zajmuje się entomologia?|Owadami|Ludźmi|Mózgiem|Rybami
+94c582|Jak nazywa się wiatr o sile 8 w skali Beauforta?|Sztorm|Huragan|Bryza|Flauta
+386987|Ile jam ma ludzkie serce?|=
+723a5c|Z jakiego gazu, poza wodorem, składają się głównie gwiazdy?|Z helu|Z tlenu|Z argonu|Z azotu
+a40cf6|Jaka jest jednostka temperatury w układzie SI?|Kelwin|Stopień Fahrenheita|Stopień Celsjusza|Stopień Rankine’a
+e14595|Jaki gaz stanowi około 78% atmosfery Ziemi?|Azot|Tlen|Argon|Dwutlenek węgla
+0a07be|Kto odkrył promieniowanie rentgenowskie?|=
+ebc86a|Jak potocznie nazywa się monotlenek diwodoru?|Woda|Metan|Amoniak|Gaz rozweselający
+1ca522|Który gaz szlachetny ma najniższą liczbę atomową?|Hel|Neon|Argon|Krypton
+699490|Gdzie w ludzkim ciele znajduje się szyszynka?|W mózgu|W pachwinie|W klatce piersiowej|W gardle
+6d133b|Który narząd atakuje przede wszystkim choroba Alzheimera?|Mózg|Płuca|Skórę|Serce
+958640|Czego stałą postacią jest suchy lód?|Dwutlenku węgla|Azotu|Amoniaku|Tlenu
+a2e145|Jaka jest jednostka oporu elektrycznego?|Om|Simens|Tesla|Dżul
+e41ca3|Od kogo pochodzi nazwa pierwiastka kiur?|Od Marii i Pierre’a Curie|Od łazika Curiosity|Od małpki Curious George|Od Stephena Curry’ego
+595069|Ile zębów mlecznych ma w sumie dziecko?|=
+57e8f4|W którym stawie znajduje się łąkotka przyśrodkowa?|W kolanowym|W łokciowym|W skokowym|W barkowym
+c325b1|Potas ma w układzie okresowym symbol K.|T
+5fe0a4|Cukrzyca typu 1 wynika z nieprawidłowej pracy wątroby.|F
+0b67f1|Jaka jest liczba atomowa strontu?|=
+2abe1a|W której części ciała znajduje się kość piszczelowa?|W nodze|W ręce|W dłoni|W głowie
+8d2d6a|Efekt Dopplera dotyczy także światła.|T
+73b8c9|Jakie są najmniejsze naczynia krwionośne człowieka?|Naczynia włosowate|Tętniczki|Żyłki|Naczynia limfatyczne
+988e30|Które z tych naczyń prowadzi krew odtlenowaną?|Tętnica płucna|Żyła płucna|Aorta|Tętnica wieńcowa
+318d87|Kto w latach 50. opracował pierwszą skuteczną szczepionkę przeciw polio?|=

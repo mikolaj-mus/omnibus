@@ -1,0 +1,113 @@
+55e128|Jaka jest stolica Szkocji?|Edynburg|Glasgow|Dundee|Londyn
+bfbe0f|Jaka jest stolica Nowej Zelandii?|=
+c338df|Kolumbia jest trzecim co do wielkości krajem Ameryki Południowej.|F
+ea395f|Który kraj jest piąty na świecie pod względem powierzchni?|Brazylia|Stany Zjednoczone|Australia|Indie
+e2b79a|Jaki jest najwyższy szczyt Kanady?|=
+076b47|Na fladze którego kraju widnieje liść klonu?|Kanady|Meksyku|Brazylii|Indii
+00e54f|Grenlandia jest prawie tak duża jak Afryka.|F
+5d387d|W jakim mieście znajduje się Uniwersytet Harvarda?|Cambridge|Providence|Nowy Jork|Waszyngton
+d3eb1f|Przez jaki kraj płynie Wołga?|Przez Rosję|Przez Bułgarię|Przez Indie|Przez Szwecję
+94dd82|Który kraj jest drugi na świecie pod względem powierzchni?|Kanada|Rosja|Chiny|Stany Zjednoczone
+a9cef3|W Japonii obowiązuje ruch lewostronny.|T
+d2dfe1|Które polskie miasto Niemcy nazywają Danzig?|Gdańsk|Warszawę|Zakopane|Poznań
+c93577|Afryka jest państwem.|F
+457f67|Na którym kontynencie leży Angola?|W Afryce|W Ameryce Południowej|W Europie|W Azji
+fc7d10|Który z tych języków NIE używa alfabetu łacińskiego?|Gruziński|Turecki|Suahili|Wietnamski
+211e1f|Który kraj ma flagę z poziomym czerwonym i białym pasem?|Monako|Bahrajn|Malta|Liechtenstein
+b51f75|Jaka jest stolica Senegalu?|Dakar|Nawakszut|Konakry|Monrovia
+8d1397|Która dzielnica Nowego Jorku leży najdalej na północ?|=
+0e9f46|Grupa wysp to archipelag.|T
+0bc5ce|Jaka jest stolica Jamajki?|=
+f570f0|Do Juneau, stolicy Alaski, nie prowadzą żadne drogi z zewnątrz.|T
+a06c51|Jaki kolor ma linia Circle na mapie londyńskiego metra?|Żółty|Czerwony|Niebieski|Zielony
+13bdc0|Jaki jest język urzędowy Bhutanu?|Dzongkha|Ladakhi|Nepalski|Tybetański
+0533c1|Z którym krajem Francja ma najdłuższą granicę lądową?|Z Brazylią|Z Niemcami|Z Hiszpanią|Z Belgią
+3d7cc3|Droga Route 66 biegnie przez całe Stany, z Kalifornii do Nowego Jorku.|F
+973670|Gdzie leży pustynia Sonora?|W Ameryce Północnej|W Ameryce Południowej|W Azji|W Afryce
+632de5|Na którym kontynencie leży Erytrea?|W Afryce|W Europie|W Azji|W Ameryce Południowej
+f8d446|Nazwa Kolumbii pochodzi od Krzysztofa Kolumba.|T
+09be85|Do którego kraju należy Gotlandia?|Do Szwecji|Do Danii|Do Norwegii|Do Niemiec
+3be212|O które wyspy spierają się Japonia i Rosja?|O Wyspy Kurylskie|O Wyspy Paracelskie|O archipelag Czagos|O Wyspy Spratly
+00be65|Jaki jest najmniejszy stan USA?|=
+ed5898|Jaki jest największy port Europy?|Rotterdam|Antwerpia|Hamburg|Amsterdam
+3dbfa5|Jak nazywa się rdzenna ludność Nowej Zelandii?|Maorysi|Aborygeni|Papuasi|Samoańczycy
+f6a267|Na jakim półwyspie leżą Hiszpania i Portugalia?|Iberyjskim|Apenińskim|Peloponeskim|Skandynawskim
+70eb67|Tokio jest stolicą Japonii.|T
+fe7a72|Malta jest najmniejszym państwem świata.|F
+d5eb21|Na fladze którego kraju widnieje złoty lew z mieczem na ciemnoczerwonym tle?|Sri Lanki|Kiribati|Szkocji|Bhutanu
+1601a5|Jaka jest stolica Ekwadoru?|Quito|Bogota|Santiago|Lima
+034533|Czym jest Laos?|Państwem|Pustynią|Rzeką|Miastem
+ce300d|Ottawa jest stolicą Kanady.|T
+ed0233|Ile gwiazd widnieje na fladze Nowej Zelandii?|=
+e09b95|Jaka jest stolica Słowacji?|Bratysława|Sofia|Lublana|Sarajewo
+56f7c9|Który z tych krajów NIE zgłasza roszczeń terytorialnych na Antarktydzie?|Stany Zjednoczone|Australia|Chile|Norwegia
+1ee2a0|San Marino to jedyny kraj otoczony w całości przez inne państwo.|F
+5d6712|Z iloma krajami graniczą lądem Stany Zjednoczone?|=
+1836d9|Który kraj po maorysku nazywa się Aotearoa?|Nowa Zelandia|Australia|Wyspy Salomona|Nowa Kaledonia
+361cc0|Laos do 1939 roku nazywał się Syjam.|F
+3cac40|Na którym kontynencie leżą Alpy?|W Europie|W Ameryce Północnej|W Azji|W Afryce
+88c975|Jaki jest najmniejszy kraj świata?|Watykan|Lesotho|Monako|San Marino
+c09b1e|Ile krajów jest większych od Australii?|=
+08f32e|W którym kraju znajdują się rysunki z Nazca?|W Peru|W Brazylii|W Kolumbii|W Ekwadorze
+96ab33|Do kogo należy Antarktyda?|Do nikogo, choć są roszczenia|Do Stanów Zjednoczonych|Do ONZ|Do Australii
+1b7329|O jaki region spierają się Pakistan, Indie i Chiny?|O Kaszmir|O Pendżab|O Tybet|O Beludżystan
+cff70a|Jaka jest stolica Łotwy?|Ryga|Mińsk|Tallinn|Wilno
+3d98ce|W którym kraju leży Timbuktu?|W Mali|W Azerbejdżanie|W Bangladeszu|W Mauretanii
+ea4b30|W którym kraju leżą miasta Brugelette, Arlon i Ath?|W Belgii|W Andorze|We Francji|W Luksemburgu
+cfd58c|Na jakim oceanie leży wyspa Reunion?|Na Indyjskim|Na Atlantyckim|Na południowym Pacyfiku|Na północnym Pacyfiku
+1c2171|Na którym kontynencie leży Gujana?|W Ameryce Południowej|W Afryce|W Ameryce Północnej|W Azji
+a2b3e3|Rosja graniczy lądem z Koreą Północną.|T
+504be8|Ile krajów związkowych mają Niemcy?|=
+6014b3|W którym kraju leży starożytne miasto Petra?|W Jordanii|W Egipcie|W Izraelu|We Włoszech
+b5e448|Który kraj ma trzy stolice?|Republika Południowej Afryki|Somalia|Chiny|Wielka Brytania
+23b750|Jaki jest największy kraj świata?|Rosja|Kanada|Chiny|Stany Zjednoczone
+a060f6|Jaka jest stolica Finlandii?|Helsinki|Tallinn|Sztokholm|Oslo
+6a988d|Które miasto nazywa się Miastem Świateł?|Paryż|Rzym|Londyn|Madryt
+8d3cb5|Który stan USA ma flagę o innym kształcie niż prostokąt?|Ohio|Floryda|Idaho|Nowy Meksyk
+8371a5|Gdzie leżały starożytne Pompeje?|We Włoszech|W Grecji|W Turcji|W Tunezji
+d1cdac|Ile stałych rzek płynie w Arabii Saudyjskiej?|=
+56dcbf|Jaka jest stolica Litwy?|Wilno|Tallinn|Helsinki|Ryga
+af81c2|Z iloma krajami graniczy lądem Rosja, nie licząc terenów spornych?|=
+0fb751|Na fladze której części Wielkiej Brytanii widnieje smok?|Walii|Anglii|Irlandii Północnej|Szkocji
+36c724|Który kontynent jest największy i najludniejszy?|Azja|Afryka|Europa|Ameryka Północna
+a77f5f|W jakim mieście stoi wieża Space Needle?|Seattle|Los Angeles|Toronto|Vancouver
+b24d84|Ile niepodległych państw leży w Ameryce Południowej?|=
+5f4f80|Jakie jest drugie co do wielkości miasto Rosji?|Petersburg|Kazań|Niżny Nowogród|Władywostok
+0829d0|Które miasto pełni rolę stolicy Szwajcarii?|Berno|Zurych|Genewa|Bazylea
+48da67|Na którym kontynencie leżą Andy?|W Ameryce Południowej|W Europie|W Azji|W Afryce
+65f1c1|Jaki największy kraj ma tylko jedną strefę czasową?|Chiny|Kanada|Indie|Rosja
+6e464f|Jak nazywa się koralowa wyspa w kształcie pierścienia?|Atol|Półwysep|Przesmyk|Delta
+94ccbd|Nazwa Argentyny pochodzi od łacińskiego słowa oznaczającego srebro.|T
+0a000e|Jaka stale zamieszkana osada leży najdalej na północ?|Alert w Kanadzie|Nagurskoje w Rosji|Barentsburg na Svalbardzie|Honningsvåg w Norwegii
+d88c3d|Który kraj graniczy zarówno z Urugwajem, jak i z Wenezuelą?|Brazylia|Argentyna|Chile|Paragwaj
+b4b22c|Na którym kontynencie leży Lesotho?|W Afryce|W Azji|W Ameryce Południowej|W Europie
+885343|Która z tych rzek jest najdłuższa w Europie?|Wołga|Dunaj|Ural|Dniepr
+8135a4|Jakie góry oddzielają Hiszpanię od Francji?|Pireneje|Alpy|Karpaty|Ural
+06b507|Jaka jest stolica Danii?|Kopenhaga|Aarhus|Odense|Aalborg
+535d3e|Jaka jest stolica Chile?|=
+3b518f|Które z tych miast NIE jest stolicą?|Sydney|Kair|Moskwa|Pekin
+f10336|Jakie jest największe miasto Maroka?|Casablanca|Rabat|Fez|Marrakesz
+bc0a60|Tartu jest stolicą Estonii.|F
+bb02b3|Jaka jest najmniejsza prowincja Kanady?|Wyspa Księcia Edwarda|Nowy Brunszwik|Nowa Szkocja|Manitoba
+3372c1|Które państwo uważa Kosowo za część swojego terytorium?|Serbia|Chorwacja|Albania|Macedonia Północna
+867787|Jaka jest stolica Białorusi?|Mińsk|Warszawa|Kijów|Wilno
+70ef32|Mongolia wchodziła w skład Związku Radzieckiego.|F
+b1bf25|Stolicą którego kraju jest Kuala Lumpur?|Malezji|Indonezji|Singapuru|Tajlandii
+33183e|Jaki język jest narodowym językiem Pakistanu?|Urdu|Hindi|Pendżabski|Paszto
+47a363|Ciało jakiego zwierzęcia ma egipski Sfinks?|Lwa|Byka|Konia|Psa
+b18e38|Jakie jest największe miasto Kanady?|=
+c291aa|Co łączy Ocean Atlantycki z Morzem Śródziemnym?|Cieśnina Gibraltarska|Kanał Sueski|Cieśnina Bosfor|Kanał Koryncki
+b95782|Kalifornia ma większą powierzchnię niż Japonia.|T
+eb66a9|W którym kraju leży Rio de Janeiro?|W Brazylii|W Peru|W Chile|W Wenezueli
+1c9c3f|Które małe państwo leży między Francją a Hiszpanią?|Andora|San Marino|Watykan|Liechtenstein
+988d7a|Na której z Wysp Kanaryjskich zderzyły się w 1977 roku dwa jumbo jety?|Na Teneryfie|Na Fuerteventurze|Na Gran Canarii|Na Lanzarote
+bb21d7|W którym kraju mieści się siedziba Światowej Organizacji Zdrowia?|W Szwajcarii|W Wielkiej Brytanii|We Francji|W Belgii
+ec1732|Jaka jest stolica Stanów Zjednoczonych?|Waszyngton|Los Angeles|Nowy Jork|Houston
+6255e6|Jaka jest stolica Wietnamu?|Hanoi|Da Nang|Hajfong|Ho Chi Minh
+99c786|Alaska jest największym stanem USA.|T
+83629a|Między jakimi krajami leży jezioro Titicaca?|Peru i Boliwią|Kenią i Ugandą|Meksykiem i USA|Indiami i Bangladeszem
+b1a546|Częścią którego królestwa jest Grenlandia?|Danii|Szwecji|Norwegii|Wielkiej Brytanii
+ef11d8|Gdzie znajdują się Schody Hiszpańskie?|W Rzymie|W Barcelonie|W Berlinie|W Londynie
+d56da3|Która z wysp Japonii jest największa?|Honsiu|Hokkaido|Sikoku|Kiusiu
+0c06e5|Jaka kraina słynie z opowieści o wampirach?|Transylwania|Śląsk|Macedonia|Toskania
+268c5f|W którym kraju znajdują się Białe Klify w Dover?|W Wielkiej Brytanii|W USA|W Holandii|W Szwecji

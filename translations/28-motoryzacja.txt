@@ -1,0 +1,30 @@
+fb3c64|Jakie zwierzę widnieje w logo marki Abarth?|Skorpion|Wąż|Byk|Koń
+165c39|Który producent opon oferuje linię „P Zero”?|=
+0f1481|W jakim mieście ma swoją kolebkę Fiat?|W Turynie|W Maranello|W Modenie|W Rzymie
+34cfae|Honda pochodzi z Japonii.|T
+d61716|Co NIE jest zadaniem oleju silnikowego?|Spalanie|Smarowanie|Chłodzenie|Ochrona przed korozją
+b2b6b6|W którym roku założono Teslę?|=
+298612|Która firma udostępniła innym patent na trzypunktowe pasy bezpieczeństwa?|=
+e0e80c|Jakie części silnika poruszają się w cylindrach w górę i w dół?|Tłoki|Resory|Chłodnice|Świece
+acfdce|Jakie zwierzę widnieje w logo Porsche?|Koń|Byk|Lew|Gepard
+6fe6b1|Od jakiej marki samochodów pochodzi nazwa wojny Czadu z Libią?|=
+935c25|Czym napędzane są samochody Tesla?|Prądem|Benzyną|Olejem napędowym|Gazem
+05b34d|W którym roku założono markę Cadillac?|=
+ee4266|W 1991 roku Mazda jako pierwsza japońska marka wygrała wyścig Le Mans.|T
+5c68a8|Która marka supersamochodów pochodzi ze Szwecji?|=
+84c65f|W jakim kraju produkowano trabanta 601?|W NRD|W Związku Radzieckim|Na Węgrzech|W Polsce
+e5eb28|Która firma stworzyła model Aventador?|=
+659b89|Jakiej marki był wehikuł czasu z „Powrotu do przyszłości”?|=
+2b306a|Ile kół ma monocykl?|=
+b4dfbd|BMW M to spółka BMW zajmująca się samochodami o sportowych osiągach.|T
+ffc164|Który system pomaga samolotom uniknąć zderzenia z innym samolotem?|=
+1da7a9|Która marka NIE należy do General Motors?|=
+2f838c|Która część silnika steruje otwieraniem zaworów za pomocą krzywek?|Wałek rozrządu|Tłok|Wał napędowy|Wał korbowy
+e38930|W jakim kraju produkuje się Ferrari?|We Włoszech|W Rumunii|W Niemczech|We Francji
+ce6bc0|Co oznaczają cztery pierścienie w logo Audi?|Cztery połączone niegdyś firmy samochodowe|Cztery kraje największej sprzedaży|Cztery fabryki Audi|Cztery koła samochodu
+deccdb|Która firma produkuje opony „Eagle” i zaopatruje wyścigi NASCAR?|=
+70680c|Jak nazywa się popularny elektryczny model Nissana?|=
+e28bed|Audi należy do Volkswagena. A do kogo należy Infiniti?|Do Nissana|Do Hondy|Do Hyundaia|Do Subaru
+f081dc|Bugatti od początku było włoską marką samochodów.|F
+ae7c37|Który z tych samolotów pasażerskich jest najdłuższy?|=
+56c0da|General Motors EV1 był pierwszym seryjnym samochodem elektrycznym dopuszczonym do ruchu.|F
