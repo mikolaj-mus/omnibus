@@ -44,7 +44,7 @@ npm run build    # gotowa gra w dist/index.html
 
 ## Pytania
 
-Tłumaczenia są w `translations/`, a wyjaśnienia pokazywane po odpowiedzi w `explanations/`, po jednym w wierszu. Pytania spoza Open Trivia Database (większość kategorii o Harrym Potterze) są w `own/`. Po zmianach:
+Tłumaczenia są w `translations/`, a wyjaśnienia pokazywane po odpowiedzi w `explanations/`, po jednym w wierszu. Pytania spoza Open Trivia Database (większość kategorii o Harrym Potterze) są w `own/`. Kategoria Fantasy zbiera pytania o fantasy, „Gwiezdnych wojnach”, Marvelu i DC z różnych kategorii źródłowych. Po zmianach:
 
 ```sh
 npm run questions:build

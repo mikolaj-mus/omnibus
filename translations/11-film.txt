@@ -9,19 +9,15 @@ bae285|Jak nazywa się robot z filmu „Dzień, w którym zatrzymała się Ziemi
 3de296|W której ekranizacji gry z 2008 roku Mark Wahlberg zagrał tytułową rolę?|=
 b5140f|Kto gra Ethana Hunta w serii „Mission: Impossible”?|=
 927e9e|Jakie miasto atakuje potwór w filmie „Projekt: Monster” (Cloverfield)?|Nowy Jork|Las Vegas|Chicago|Orlando
-8764d7|Kto gra Obi-Wana Kenobiego w epizodach I-III „Gwiezdnych wojen”?|=
 181bb6|Jak nazywa się „przyjaciel” rozbitka z filmu „Cast Away: poza światem”?|=
 1d1c74|Jakiej rasy był pies z filmu „Marley i ja” (2008)?|Labrador retriever|Golden retriever|Dalmatyńczyk|Shiba inu
 584d3c|W jakim fikcyjnym mieście dzieje się „Wielka Szóstka”?|=
-a2db9f|Jak nazywa się pomarańczowo-biały robot z filmu „Gwiezdne wojny: Przebudzenie Mocy”?|=
 3baa02|Z którego filmu pochodzi kwestia „Say hello to my little friend!”?|Człowiek z blizną|Wściekłe psy|Gorączka|Chłopcy z ferajny
 7b52cf|Jaki tytuł nosi pierwszy film o Jamesie Bondzie, z 1962 roku?|Doktor No|Pozdrowienia z Rosji|Goldfinger|Operacja Piorun
-fe4b11|Kto jest głównym przeciwnikiem Batmana w filmie „Mroczny Rycerz powstaje” (2012)?|Bane|Joker|Pingwin|Człowiek-Zagadka
 9deb26|Shaquille O’Neal zagrał w filmie „Kosmiczny mecz” z lat 90.|F
 75b984|Kto wyreżyserował „Amerykańskie graffiti” (1973)?|=
 816e32|Który z tych filmów NIE powstał na podstawie prozy Stephena Kinga?|Coś|Carrie|Misery|Zielona mila
 9dbc89|Z którego filmu pochodzi kwestia „Houston, mamy problem”?|Apollo 13|Pierwszy krok w kosmos|Koziorożec 1|W pułapce kosmosu
-29165a|George Lucas wyreżyserował wszystkie trzy części oryginalnej trylogii „Gwiezdnych wojen”.|F
 14a3b3|Kto zagrał Willy’ego Wonkę w filmie „Willy Wonka i fabryka czekolady” z 1971 roku?|Gene Wilder|Shia LaBeouf|Peter Ostrum|Johnny Depp
 9354ba|Kto wyreżyserował „Kształt wody” (2017)?|=
 eefddf|Kto zagrał w filmach „Top Gun”, „Jerry Maguire” i „Urodzony 4 lipca”?|=
@@ -33,7 +29,6 @@ eefddf|Kto zagrał w filmach „Top Gun”, „Jerry Maguire” i „Urodzony 4 
 66b25b|Z którego filmu pochodzi kwestia „Nobody puts Baby in a corner”?|Dirty Dancing|Trzech mężczyzn i dziecko|Wolny dzień Ferrisa Buellera|Dziewczyna w różowej sukience
 11024d|Jaki potwór jako pierwszy pojawił się u boku Godzilli?|Anguirus|King Kong|Mothra|King Ghidorah
 2b7754|Jaką datę każe zapamiętać zamaskowany mściciel z filmu „V jak Vendetta”?|5 listopada|6 listopada|4 listopada|5 września
-a17b8f|Jakiego superbohatera Marvela grał Chris Evans, zanim został Kapitanem Ameryką?|Ludzką Pochodnię|Cyclopsa|Icemana|Daredevila
 4627f6|Kto napisał i wyreżyserował „Pluton” (1986)?|=
 0c8f64|Do którego filmu nawiązuje kwestia „Pierwsza zasada: nie rozmawiamy o tym”?|Podziemny krąg|Wyspa|Zakładnicy|American Pie
 52680f|Kto gra Alice w filmowej serii „Resident Evil”?|Milla Jovovich|Kate Beckinsale|Michelle Rodriguez|Charlize Theron
@@ -50,8 +45,6 @@ af5c2e|Kto w oryginale podkładał głos papudze Jago w „Aladynie” Disneya (
 15ea59|Bohater grany przez DiCaprio w „Zjawie” ściga zabójcę swojego syna.|T
 795100|W którym filmie występuje wielki, puchaty duch lasu, który sprawia, że rosną drzewa?|Mój sąsiad Totoro|Hop|Strażnicy marzeń|Alicja w Krainie Czarów
 a17731|Który cytat NIE pochodzi z „Casablanki” (1942)?|„Szczerze mówiąc, moja droga, nic mnie to nie obchodzi”|„Twoje zdrowie, mała”|„Ze wszystkich knajp na świecie ona musiała wejść do mojej”|„Aresztować podejrzanych, tych co zwykle”
-6f4b55|Kto podkładał głos smokowi Draco w filmie „Ostatni smok” (Dragonheart, 1996)?|=
-3ceaca|Jak w „Gwiezdnych wojnach” nazywa się rząd utworzony po upadku Imperium Galaktycznego?|Nowa Republika|Sojusz Rebeliantów|Szkarłatny Świt|Najwyższy Porządek
 e4b778|Jakim samochodem jest Pursuit Special, którym jeździ Mad Max?|=
 0fbdf2|Na której wyspie znajduje się Ośrodek B firmy InGen z serii „Park Jurajski”?|=
 57faac|Kto w oryginale podkładał głos Toadowi w filmie „Super Mario Bros.” (2023)?|Keegan-Michael Key|Seth Rogen|Charlie Day|Jack Black

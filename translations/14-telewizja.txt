@@ -5,9 +5,7 @@ b0b615|Kto zagrał główną rolę w serialu „24 godziny”?|=
 c66fff|Który scenarzysta pracował zarówno przy „Doktorze Who”, jak i „Sherlocku”?|Steven Moffat|Phil Ford|Russell T Davies|Toby Whithouse
 95f0fb|Kogo gra David Morrissey w „The Walking Dead”?|Gubernatora|Negana|Ricka Grimesa|Daryla Dixona
 c1c8d9|Kto jest głównym bohaterem serialu „Tożsamość szpiega” (Burn Notice)?|=
-f650cb|Jakiego superbohatera gra Grant Gustin w serialu o tym samym tytule?|Flasha|Green Arrowa|Black Canary|Daredevila
 9a8c66|Jak nazywają się główni przeciwnicy ludzi w „Battlestar Galactica”?|Cyloni|Kolektyw|Federacja|Rebelianci
-2fd983|Jak nazywa się miecz Jona Snowa w „Grze o tron”?|Długi Pazur|Wierny Przysiędze|Wdowi Płacz|Igła
 3e4e33|Która rasa ze „Star Treka” rozwija się przez asymilację innych?|Borg|Wolkanie|Betazoidzi|Klingoni
 221ee5|Co Jedenastka ze „Stranger Things” najbardziej lubi jeść?|Gofry Eggo|Tosty|Płatki kukurydziane|Jajka na bekonie
 2002df|Kto był pierwszym odtwórcą roli Doktora w „Doktorze Who”?|=
@@ -20,12 +18,9 @@ ac7ca8|Jak ma na imię nastoletnia czarownica grana przez Melissę Joan Hart?|=
 9f63a5|Doktor z serialu „Doktor Who” wszedł w posiadanie TARDIS, kradnąc ją.|T
 b6a1b3|Za co Bart Simpson sprzedaje duszę w odcinku „Bart Sells His Soul”?|Za 5 dolarów|Za grę wideo|Za 100 dolarów|Za wielkiego lizaka
 3fe06a|Jak wabi się kot Daty w serialu „Star Trek: Następne pokolenie”?|=
-5d6908|Jaki kontynent leży za Wąskim Morzem, na wschód od Westeros?|=
 0924af|Ile sezonów miał serial „Gwiezdne wrota” (Stargate SG-1)?|=
 501032|Ile sezonów miał serial „Stargate Universe”?|=
 8a9d34|Jak brzmi drugie imię kapitana Jamesa T. Kirka ze „Star Treka”?|=
-532123|Na podstawie jakiego cyklu książek powstała „Gra o tron”?|Pieśń lodu i ognia|Koło czasu|Harry Potter|Wiedźmin
-59fbe3|Jaki serial wywodzi się z „Flasha” i „Arrow”, a jego bohaterowie pojawili się w obu tych produkcjach?|=
 3c167f|W którym roku telewizja po raz pierwszy pokazała SpongeBoba Kanciastoportego?|1999|2000|2003|1997
 eb561f|Kto gra Waltera White’a w „Breaking Bad”?|=
 44137d|Na jaki nowotwór choruje Walter White z „Breaking Bad”?|Raka płuca|Raka prostaty|Guza mózgu|Raka jądra

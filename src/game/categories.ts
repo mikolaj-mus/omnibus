@@ -11,6 +11,7 @@ export const CATEGORIES: Category[] = [
   { id: 12, name: 'Muzyka', icon: '🎵' },
   { id: 14, name: 'Seriale i telewizja', icon: '📺' },
   { id: 10, name: 'Książki', icon: '📚' },
+  { id: 35, name: 'Fantasy', icon: '🐉' },
   { id: 33, name: 'Harry Potter', icon: '🪄' },
   { id: 34, name: 'Harry Potter – filmy', icon: '🦉' },
   { id: 20, name: 'Mitologia', icon: '⚡' },

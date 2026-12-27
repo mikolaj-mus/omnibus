@@ -5,9 +5,7 @@ b0b615|Akcja toczyła się w czasie rzeczywistym: jeden odcinek to jedna godzina
 c66fff|Moffat stworzył „Sherlocka” z Markiem Gatissem, a pomysł narodził się w pociągu. W „Doktorze Who” wymyślił Płaczące Anioły.
 95f0fb|Gubernator rządzi miasteczkiem Woodbury i trzyma głowy zombie w akwariach.
 c1c8d9|Westen to szpieg zwolniony bez wyjaśnień i uwięziony w Miami. Tytuł oznacza komunikat, że agent jest niewiarygodny.
-f650cb|Barry Allen zyskał szybkość po uderzeniu pioruna. Serial miał dziewięć sezonów.
 9a8c66|Cyloni zbuntowali się przeciw ludziom, którzy ich stworzyli. W nowej wersji część z nich wygląda jak człowiek.
-2fd983|Miecz z valyriańskiej stali dał Jonowi komendant Mormont za uratowanie życia. Rękojeść przerobiono na głowę wilkora.
 3e4e33|Borg wszczepia ofiarom maszyny i włącza je do zbiorowej świadomości. Ich hasło: „Opór jest daremny”.
 221ee5|Sprzedaż gofrów Eggo wyraźnie wzrosła po premierze serialu. Akcja dzieje się w latach 80. w fikcyjnym Hawkins.
 2002df|Hartnell grał Doktora w latach 1963-1966. Gdy zachorował, scenarzyści wymyślili regenerację, by móc zmienić aktora.
@@ -20,12 +18,9 @@ ac7ca8|W domu Sabriny mieszka czarny kot Salem, czarodziej ukarany za próbę po
 9f63a5|Doktor wolał powiedzieć, że ją „pożyczył”. Z zewnątrz pojazd wygląda jak policyjna budka telefoniczna, a w środku jest ogromny.
 b6a1b3|Bart sprzedaje Milhouse’owi kartkę z napisem „dusza Barta Simpsona”. Potem automatyczne drzwi przestają go zauważać.
 3fe06a|Android Data uczy się od kota ludzkich uczuć. Napisał nawet „Odę do Spota”.
-5d6908|Na Essos wychowała się Daenerys i mieszkają Dothrakowie. Leży tam też wolne miasto Braavos.
 0924af|Serial emitowano w latach 1997-2007. Wyrósł z filmu kinowego z 1994 roku.
 501032|Serial opowiadał o grupie uwięzionej na starożytnym statku. Skasowano go bez pełnego zakończenia historii.
 8a9d34|Imię pochodzi od rzymskiego cesarza Tyberiusza. We wczesnym odcinku na nagrobku Kirka widniało błędnie „James R. Kirk”.
-532123|Tytuł serialu to tytuł tylko pierwszego tomu. Serial prześcignął książki, bo autor nie zdążył dokończyć cyklu.
-59fbe3|Bohaterowie podróżują w czasie statkiem Waverider i naprawiają historię.
 3c167f|Twórca Stephen Hillenburg uczył wcześniej biologii morskiej. Bohater miał się początkowo nazywać SpongeBoy.
 eb561f|Cranston był wcześniej znany z komedii „Zwariowany świat Malcolma”. Za Waltera White’a dostał cztery nagrody Emmy.
 44137d|Nauczyciel chemii zaczyna produkować metamfetaminę, by zabezpieczyć rodzinę. Akcja toczy się w Albuquerque.

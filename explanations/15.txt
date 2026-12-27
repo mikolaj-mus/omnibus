@@ -16,7 +16,6 @@ bcb09f|Kapłan leczy i przejmuje karty przeciwnika. Mnich, choć jest w „World
 86a51e|Enklawa była ważna w „Falloucie 2” i „3”. Do czwartej części dodano ją dopiero aktualizacją w 2024 roku.
 dc9627|Szwedzkie studio słynie ze złożonych strategii, takich jak „Europa Universalis” i „Crusader Kings”.
 0674ff|To startery z regionu Johto z gier „Gold” i „Silver”. Pierwsza trójka należy do Kanto, a trzecia do Hoenn.
-f4f03a|Oddział Delta tworzą czterej klony-komandosi: Boss, Fixer, Scorch i Sev.
 a61444|Konsola z 1996 roku miała 64-bitowy procesor, co było chwytem reklamowym. Większość gier i tak liczyła w 32 bitach.
 e8b017|Nintendo nie dostało praw do Popeye’a. Zastąpiono więc Bluta gorylem, a marynarza postacią, z której wyrósł Mario.
 3663cb|Gra ukazała się w 1985 roku. W 1990 roku do Ameryki trafiło „Super Mario Bros. 3”.
@@ -30,6 +29,5 @@ e937e0|Łóżka pozwoliły wreszcie przespać noc. Głód pojawił się dopiero 
 6edaac|W zamian Wenecja ma podwójną liczbę szlaków handlowych i może wykupywać miasta-państwa.
 bc4e17|Grę stworzyło kanadyjskie BioWare. Decyzje komandora Sheparda przenosiły się do kolejnych części.
 4edefa|Marie i Callie tworzą duet Squid Sisters. Ich imiona nawiązują do kalmarów: razem brzmią jak „calamari”.
-b84df8|Dodatek z 2018 roku podniósł limit ze 110 do 120. W następnym, „Shadowlands”, poziomy ścięto i maksimum wyniosło 60.
 ea3f31|Jej imię to hołd dla Walentyny Tierieszkowej, pierwszej kobiety w kosmosie. Dodano ją w wersji 1.0 w 2015 roku.
 c7b617|„Enter the Gungeon” wydało Devolver Digital. „Undertale” zebrało na Kickstarterze ponad 50 tysięcy dolarów.

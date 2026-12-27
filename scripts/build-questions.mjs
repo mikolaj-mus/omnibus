@@ -3,7 +3,7 @@
 //     lub id|pytanie|=   gdy odpowiedzi nie wymagają tłumaczenia.
 // Wyjaśnienia: explanations/*.txt, wiersz: id|tekst.
 // Własne pytania: own/NN.txt, wiersz: id|trudność|pytanie|poprawna|błędna|błędna|błędna|wyjaśnienie.
-// Numer na początku nazwy pliku to kategoria. 33 i 34 zbierają pytania z „Książek” (10) i „Filmu” (11).
+// Numer na początku nazwy pliku to kategoria. 33 i 34 zbierają pytania z „Książek” (10) i „Filmu” (11), a 35 (Fantasy) z różnych kategorii.
 // id = pierwsze 6 znaków SHA-1 z angielskiej treści pytania.
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -33,7 +33,7 @@ for (const file of readdirSync('translations').filter((f) => f.endsWith('.txt'))
     const en = src.get(id);
     if (!en) { err('nieznane id'); continue; }
     if (out.has(id)) { err('powtórzone id'); continue; }
-    if (en.cat !== (SOURCE_CAT[cat] ?? cat)) err('zła kategoria');
+    if (cat !== 35 && en.cat !== (SOURCE_CAT[cat] ?? cat)) err('zła kategoria');
     let ok, bad;
     if (en.type === 'boolean') {
       if (a.length !== 1 || a[0] !== en.ok[0]) err(`w źródle jest ${en.ok}`);

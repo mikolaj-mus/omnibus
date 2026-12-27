@@ -16,7 +16,6 @@ bcb09f|Która z tych klas występuje w „Hearthstone”?|Kapłan|Mędrzec|Klery
 86a51e|Która frakcja NIE występuje w podstawowej wersji „Fallouta 4”?|Enklawa|Minutemani|Bractwo Stali|Instytut
 dc9627|Które studio stworzyło strategię „Stellaris”?|=
 0674ff|Które Pokémony są starterami w drugiej generacji gier?|Chikorita, Cyndaquil i Totodile|Bulbasaur, Charmander i Squirtle|Treecko, Torchic i Mudkip|Turtwig, Chimchar i Piplup
-f4f03a|Jak nazywa się dowodzony przez gracza oddział w „Star Wars: Republic Commando”?|=
 a61444|Do czego odnosi się liczba 64 w nazwie Nintendo 64?|Do 64-bitowego procesora|Do liczby megabajtów RAM|Do pojemności kartridży|Do liczby gier na premierę
 e8b017|„Donkey Kong” miał być początkowo grą o Popeye’u.|T
 3663cb|„Super Mario Bros.” ukazało się w 1990 roku.|F
@@ -30,6 +29,5 @@ e937e0|Co dodano do Minecrafta (Java) w wersji Beta 1.3?|Łóżka|Głód|Nether|
 6edaac|Która cywilizacja w „Civilization V” nie może zakładać kolejnych miast?|Wenecja|Indie|Polska|Portugalia
 bc4e17|W którym roku ukazała się pierwsza część „Mass Effect”?|=
 4edefa|Która z tych postaci pochodzi ze „Splatoona”?|=
-b84df8|Jaki był maksymalny poziom postaci w „World of Warcraft: Battle for Azeroth”?|=
 ea3f31|Jak nazywa się jedyna kobieta w oryginalnej czwórce z „Kerbal Space Program”?|=
 c7b617|Która z tych gier NIE była finansowana przez zbiórkę internetową?|=
